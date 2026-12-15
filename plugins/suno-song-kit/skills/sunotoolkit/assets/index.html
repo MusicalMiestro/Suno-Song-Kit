@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="ssk-version" content="0.3.0">
+<meta name="ssk-version" content="0.4.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suno Song Kit (For 6.0)</title>
+<title>Suno Song Kit (For 6.1)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -202,7 +202,7 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
 <body>
 
 <header class="top">
-  <div class="brand"><h1>Suno Song Kit<span>For 6.0</span></h1></div>
+  <div class="brand"><h1>Suno Song Kit<span>For 6.1</span></h1></div>
   <div class="songbar">
     <select id="pickSong" aria-label="Open a song"></select>
     <button class="btn" id="newSong">New song</button>
@@ -357,10 +357,10 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
         <option value="free">Free plan sketch</option>
       </select>
       <div class="g2">
-        <div><label for="sModel">Model</label><select id="sModel"><option>v6</option><option>v6-wild</option><option>v6-mini</option></select></div>
+        <div><label for="sModel">Model</label><select id="sModel"><option>v6.1</option><option>v6.1-wild</option><option>v6-mini</option><option>v6</option><option>v6-wild</option></select></div>
         <div><label for="sVariety">Variety</label><select id="sVariety"><option>0</option><option>low</option><option>moderate</option><option>high</option></select></div>
         <div><label for="sInf">Style Influence</label><select id="sInf"><option>Strong</option><option>Middle</option><option>Loose</option></select></div>
-        <div><label for="sWeird">Weirdness</label><input id="sWeird" placeholder="50%"></div>
+        <div><label for="sWeird">Weirdness</label><input id="sWeird" placeholder="35%"></div>
         <div><label for="sMax">Max Mode</label><select id="sMax"><option>Off</option><option>On</option><option>not available</option></select></div>
         <div><label for="sDur">Duration</label><input id="sDur" placeholder="Auto, or 3:15"></div>
         <div><label for="sGender">Vocal Gender</label><select id="sGender"><option>Auto</option><option>Female</option><option>Male</option></select></div>
@@ -558,7 +558,7 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
 
 </main>
 
-<footer class="credit"><span>Suno Song Kit (For 6.0), version 0.3.0</span><span>Created by Christopher Rowe, zombieradish@gmail.com</span></footer>
+<footer class="credit"><span>Suno Song Kit (For 6.1), version 0.4.0</span><span>Created by Christopher Rowe, zombieradish@gmail.com</span></footer>
 
 <script>
 {
@@ -610,7 +610,7 @@ function newId(){ return 's' + Date.now().toString(36) + Math.random().toString(
 function blankSong(){
   return {id:newId(), artist:'', album:'', title:'Untitled song', lyrics:'', notes:'', style:'', exclude:'',
     bpm:120, beats:4, unit:4, feel:1, target:'3:30', plan:null, chat:[], heart:{}, checks:{}, versions:[], takes:[], energy:{},
-    set:{model:'v6', variety:'0', inf:'Strong', weird:'50%', max:'Off', dur:'Auto', gender:'Auto', inst:false},
+    set:{model:'v6.1', variety:'0', inf:'Strong', weird:'35%', max:'Off', dur:'Auto', gender:'Auto', inst:false},
     saved:0, edited:Date.now()};
 }
 
@@ -870,11 +870,14 @@ function heartText(){
 function songContext(){
   return `SONG: "${cur.title}" by ${cur.artist || 'unknown artist'}${cur.album ? ', album ' + cur.album : ''}\n\nSTYLE BOX:\n${cur.style || '(empty)'}\n\nEXCLUDE:\n${cur.exclude || '(empty)'}\n\nLYRIC SHEET:\n${cur.lyrics || '(empty)'}\n\nWRITER'S NOTES:\n${cur.notes || '(empty)'}\n\nHEART OF THE SONG:\n${heartText()}\n\nARTIST PROFILE (write so it sounds like this artist):\n${profileText()}`;
 }
-const houseRules = `House rules for Suno v6:
+const houseRules = `House rules for Suno v6.1:
 - Directions and meta tags go in [square brackets]. Parentheses get sung, so only use them for sung backing vocals or echoes.
 - Never put artist or band names in a style box.
 - Style boxes are plain sentences, no labels, in this order: genre, voice, beat, players, arc, mix, mood. Hard max 900 characters.
 - Negatives go in the Exclude box as plain items, not in the style.
+- Settings: model v6.1 (v6.1-wild for surprises, v6-mini on free accounts), Variety 0, Style Influence Strong. Weirdness 30-40% for normal songs, 40-50% for unusual fusions, 10-30% for covers.
+- End songs with [Instrumental Outro], [Hard Stop], [End] unless the song should stop dead on its last word.
+- Tested pitfalls: "breathy" makes singers whisper, ALL CAPS comes out as yelling, long dot trails cause yodeling, one-word tags can get sung, room words like cathedral drown the vocal in reverb.
 - Singable lines: strong meaning word on the last beat, don't end on "the", "a", "of" and similar, avoid long lines.
 - The writer's own lyrics are theirs. Never change, add or remove their words unless they clearly ask you to.
 
@@ -913,7 +916,7 @@ async function sendChat(text){
   cur.chat.push(waiting); drawChat();
   // send the song fresh every time, plus the last few messages
   const recent = cur.chat.filter(m => !m.wait).slice(-12);
-  const msgs = [{role:'user', content:`You are a hit songwriter and producer helping someone write a song for Suno v6, inside their songwriting notepad. Talk plainly at a high school reading level, keep answers short and useful. When you give lyric lines, give them clean so they can be pasted, with [section] tags where it helps.\n\n${houseRules}\n\nHere is their song right now:\n\n${songContext()}\n\nReply "Ready." and wait for their question.`},
+  const msgs = [{role:'user', content:`You are a hit songwriter and producer helping someone write a song for Suno v6.1, inside their songwriting notepad. Talk plainly at a high school reading level, keep answers short and useful. When you give lyric lines, give them clean so they can be pasted, with [section] tags where it helps.\n\n${houseRules}\n\nHere is their song right now:\n\n${songContext()}\n\nReply "Ready." and wait for their question.`},
     {role:'assistant', content:'Ready.'}].concat(recent.map(m => ({role:m.role, content:m.content})));
   try{
     const r = await sample(msgs, {modelTier:'default', cache:false, onText: ({text}) => { waiting.content = text || 'Thinking...'; drawChat(); }});
@@ -1104,10 +1107,10 @@ const setFields = [['sModel','model'],['sVariety','variety'],['sInf','inf'],['sW
 setFields.forEach(([id,k]) => $(id).addEventListener('input', () => { cur.set[k] = $(id).value; changed(); setHints(); }));
 $('sInst').addEventListener('change', () => { cur.set.inst = $('sInst').checked; changed(); });
 const presets = {
-  precision:{model:'v6', variety:'0', inf:'Strong', weird:'45%', max:'Off', dur:'Auto'},
-  explore:{model:'v6-wild', variety:'moderate', inf:'Middle', weird:'70%', max:'Off', dur:'Auto'},
-  long:{model:'v6', variety:'0', inf:'Strong', weird:'40%', max:'On', dur:'Auto'},
-  loop:{model:'v6', variety:'0', inf:'Strong', weird:'30%', max:'Off', dur:'Auto', inst:true},
+  precision:{model:'v6.1', variety:'0', inf:'Strong', weird:'35%', max:'Off', dur:'Auto'},
+  explore:{model:'v6.1-wild', variety:'moderate', inf:'Middle', weird:'70%', max:'Off', dur:'Auto'},
+  long:{model:'v6.1', variety:'0', inf:'Strong', weird:'35%', max:'On', dur:'Auto'},
+  loop:{model:'v6.1', variety:'0', inf:'Strong', weird:'30%', max:'Off', dur:'Auto', inst:true},
   free:{model:'v6-mini', variety:'0', inf:'Strong', weird:'50%', max:'not available', dur:'Auto'}
 };
 $('preset').addEventListener('change', () => {
@@ -1260,7 +1263,7 @@ function buildFusion(){
   const bShow = B ? B.band[0].inst : (band[1] ? band[1].inst : first);
   const peak = B && /drop/i.test(B.arc) ? 'Drop' : 'Chorus';
   $('fTags').innerHTML = `Tag starters using the same words: [Intro: ${esc(first)}] [Verse 1: ${esc(A.name.toLowerCase())} feel${$('fInst').checked ? '' : ', lead vocal'}] [Build] [${peak}: ${esc(bShow)}] [Break: ${esc(first)}] [Final ${peak}]<br>` +
-    `Exclude starters: ${esc(fusionEx.join(', ') || 'none')}<br>` + (B ? 'For fusions, Weirdness around 50-60% helps Suno keep both sides.' : '');
+    `Exclude starters: ${esc(fusionEx.join(', ') || 'none')}<br>` + (B ? 'For fusions, Weirdness around 40-50% helps Suno keep both sides. Go up to 60% only if one side keeps losing.' : '');
 }
 $('band').addEventListener('input', e => { const el = e.target, i = +el.dataset.i; if(isNaN(i)) return; band[i][el.dataset.k] = el.value; buildFusion(); });
 $('band').addEventListener('click', e => { const d = e.target.dataset.del; if(d !== undefined){ band.splice(+d,1); drawBand(); } });
@@ -1520,7 +1523,7 @@ async function suggest(refresh){
   if(t.kind === 'song') job = cur.lyrics.trim() ? 'Suggest a reworked version of the WHOLE song: lyrics and [meta tags]. Return the complete song.' : 'Write a first draft of the whole song with [section] and [meta tags], based on the style and notes.';
   if(t.kind === 'section') job = `Suggest a new version of the "${t.name}" section only, lyrics and its [meta tags]. Start with its section tag line, like [${t.name}: ...]. Return only that section.\n\nTHE SECTION NOW:\n${t.text}`;
   if(t.kind === 'lines') job = `Suggest replacements for ${t.picked.length} line(s) inside "${t.name}". Return exactly ${t.picked.length} line(s), one per line, no tags, no numbering. Keep about the same syllable count as each line you replace, and make them fit the lines around them.\n\nTHE WHOLE SECTION FOR CONTEXT:\n${t.section}\n\nTHE LINES TO REPLACE:\n${t.text}`;
-  const prompt = `You are a hit songwriter and producer helping with a song for Suno v6. The writer clicked a Suggestor button because they want a fresh idea.\n\n${houseRules.replace('- The writer\'s own lyrics are theirs. Never change, add or remove their words unless they clearly ask you to.', '- The writer asked for this suggestion, so you may rewrite the part they picked. Keep the song\'s story, point of view and voice.')}\n\n${songContext()}\n\nJOB:\n${job}${pass ? '\n\n' + pass : ''}\n\n${hint ? 'WHAT THE WRITER WANTS: ' + hint + '\n\n' : 'The writer left no notes, so make the call yourself: what would make this part hit harder?\n\n'}${sgHistory.length ? 'They already saw these suggestions and want something COMPLETELY DIFFERENT: a new angle, new images, new rhymes, not a small edit:\n---\n' + sgHistory.join('\n---\n') + '\n---\n\n' : ''}Answer with JSON only, no other text: {"lyrics": "the suggested text, using \\n for new lines", "why": "one or two short plain sentences on what you changed and why, high school reading level"}`;
+  const prompt = `You are a hit songwriter and producer helping with a song for Suno v6.1. The writer clicked a Suggestor button because they want a fresh idea.\n\n${houseRules.replace('- The writer\'s own lyrics are theirs. Never change, add or remove their words unless they clearly ask you to.', '- The writer asked for this suggestion, so you may rewrite the part they picked. Keep the song\'s story, point of view and voice.')}\n\n${songContext()}\n\nJOB:\n${job}${pass ? '\n\n' + pass : ''}\n\n${hint ? 'WHAT THE WRITER WANTS: ' + hint + '\n\n' : 'The writer left no notes, so make the call yourself: what would make this part hit harder?\n\n'}${sgHistory.length ? 'They already saw these suggestions and want something COMPLETELY DIFFERENT: a new angle, new images, new rhymes, not a small edit:\n---\n' + sgHistory.join('\n---\n') + '\n---\n\n' : ''}Answer with JSON only, no other text: {"lyrics": "the suggested text, using \\n for new lines", "why": "one or two short plain sentences on what you changed and why, high school reading level"}`;
   try{
     const r = await sample(prompt, {modelTier:'default', cache:false});
     let out = null;
@@ -2193,7 +2196,7 @@ drawMyWords();
 /* ---------- copy all ---------- */
 $('copyAll').addEventListener('click', e => {
   const s = cur.set;
-  const txt = `STYLE (${cur.style.length} characters)\n${cur.style}\n\nEXCLUDE\n${cur.exclude}\n\nSETTINGS\nModel: ${s.model}\nVariety: ${s.variety}\nStyle Influence: ${s.inf}\nWeirdness: ${s.weird}\nMax Mode: ${s.max}\nDuration: ${s.dur}\nVocal Gender: ${s.gender}\nInstrumental: ${s.inst ? 'On' : 'Off'}\n\nLYRICS\n${cur.lyrics}`;
+  const txt = `SETTINGS\nModel: ${s.model}\nVariety: ${s.variety}\nStyle Influence: ${s.inf}\nWeirdness: ${s.weird}\nMax Mode: ${s.max}\nDuration: ${s.dur}\nVocal Gender: ${s.gender}\nInstrumental: ${s.inst ? 'On' : 'Off'}\n\nLYRICS\n${cur.lyrics}\n\nSTYLE (${cur.style.length} characters)\n${cur.style}\n\nEXCLUDE\n${cur.exclude}`;
   copyText(txt, e.target);
 });
 window.addEventListener('beforeunload', () => { if(dirty) saveLocal(); });

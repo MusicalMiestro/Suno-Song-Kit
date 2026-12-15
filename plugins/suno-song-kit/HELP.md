@@ -1,6 +1,6 @@
-# Suno Song Kit (For 6.0): Help
+# Suno Song Kit (For 6.1): Help
 
-Version 0.3.0
+Version 0.4.0
 Created by Christopher Rowe, zombieradish@gmail.com
 
 This guide covers everything in the kit: how to install it, what every tab does, a full walkthrough from idea to Suno, and what to do when something goes wrong.
@@ -36,11 +36,11 @@ This guide covers everything in the kit: how to install it, what every tab does,
 
 ## 1. What the kit is
 
-The Suno Song Kit is a songwriting workbench for Suno v6 (models v6, v6-wild and v6-mini). It lives in your own Claude account as a private page, so only you can see it.
+The Suno Song Kit is a songwriting workbench for Suno v6.1 (models v6.1, v6.1-wild and v6-mini; old v6 and v6-wild are still in the menu for matching older songs). It lives in your own Claude account as a private page, so only you can see it.
 
 It does three jobs:
 - **Write:** a notepad for lyrics and ideas, with a Claude chat beside it that can see your song.
-- **Build:** the style box, Exclude list, section tags and Suno settings, in the formats Suno v6 reads best.
+- **Build:** the style box, Exclude list, section tags and Suno settings, in the formats Suno v6.1 reads best.
 - **Check:** catches the things that make Suno go weird, plus lines that sound forced, cliched or AI-written.
 
 When everything's ready, one button copies the whole package so you can paste it into Suno.
@@ -71,7 +71,7 @@ You can also bookmark the kit's link. It's a normal claude.ai page.
 - **Song picker:** switch between your songs. They're grouped by artist and album.
 - **New song:** starts a blank song under the same artist and album, then takes you to My songs to name it.
 - **Save:** saves the song to your Claude account. The note under the buttons tells you if anything is unsaved.
-- **Copy all for Suno:** copies the style, Exclude list, settings and lyrics in one go, labeled and ready to paste into Suno's boxes.
+- **Copy all for Suno:** copies the settings, lyrics, style and Exclude list in one go, in the same order as Suno's Create page, labeled and ready to paste.
 
 The tab bar stays at the top while you scroll. The numbered tabs follow the order most songs get made in. Rhymes and My songs are tools you can open any time.
 
@@ -360,7 +360,7 @@ They're probably in parentheses. Move them into [square brackets]. The red pen f
 Check Plan length, then set Duration in Suno to match. Cut verse lines before cutting chorus repeats.
 
 **Suno flattened my odd meter into 4/4.**
-Describe the groove in words in the style ("lopsided 7/8 groove counted 2+2+3"), raise Weirdness to about 55-65%, or try v6-wild.
+Describe the groove in words in the style ("lopsided 7/8 groove counted 2+2+3"), raise Weirdness to about 55-65%, or try v6.1-wild.
 
 **I accepted a suggestion and want my old lyrics back.**
 Press Undo right away, or go to Versions and notes and restore "Before a Suggestor change."
@@ -369,11 +369,12 @@ Press Undo right away, or go to Versions and notes and restore "Before a Suggest
 
 ## 12. Version history
 
+- **0.4.0:** updated for Suno v6.1: new model menu (v6.1 first), new Weirdness defaults (30-40% normal, 40-50% fusions), Copy all now follows Suno's page order, and the chat knows the tested pitfalls and the new ending.
 - **0.3.0:** this help guide, version and credit added to the kit, plugin and readme.
 - **0.2.0:** rhyme dictionary built on install and loaded in small pieces, rhymes grouped by syllable count, three-syllable rhymes, My words, the rhyme builder, and the songwriter skill.
 - **0.1.0:** first plugin release of the Suno Song Kit (For 6.0).
 
 ---
 
-Suno Song Kit (For 6.0), version 0.3.0
+Suno Song Kit (For 6.1), version 0.4.0
 Created by Christopher Rowe, zombieradish@gmail.com

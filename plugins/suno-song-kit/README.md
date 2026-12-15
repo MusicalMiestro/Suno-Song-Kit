@@ -1,6 +1,6 @@
-# Suno Song Kit (For 6.0)
+# Suno Song Kit (For 6.1)
 
-Version 0.3.0. Created by Christopher Rowe, zombieradish@gmail.com
+Version 0.4.0. Created by Christopher Rowe, zombieradish@gmail.com
 
 Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Kit. The first time, it makes the copy in your Claude account. After that, it just reopens it.
 
@@ -8,7 +8,7 @@ Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Ki
 
 1. **Write:** a notepad (lyric sheet, Heart of the song, notes) next to a Claude chat that can see your song
 2. **Plan length:** sections, bars and run time for your BPM
-3. **Style:** style box with a 900 character count, Suno v6 settings and presets, and a Fusion maker that writes the style for you
+3. **Style:** style box with a 900 character count, Suno v6.1 settings and presets, and a Fusion maker that writes the style for you
 4. **Exclude:** tick boxes for the things that keep sneaking in
 5. **Tags:** an energy map and section tags, without touching your words
 6. **Suggestor:** suggestions for the whole song, one section or picked lines, with revision passes and red marks on what changed

@@ -1,6 +1,6 @@
 ---
 name: sunotoolkit
-description: Opens the Suno Song Kit (For 6.0), a songwriting page for Suno v6 with a notepad, Claude chat, style and Exclude builders, tag helper, Suggestor, lyric checks and saved songs. Use when the user types /sunotoolkit, or asks to open, install, update or reset the Suno song kit or Suno toolkit.
+description: Opens the Suno Song Kit (For 6.1), a songwriting page for Suno v6.1 with a notepad, Claude chat, style and Exclude builders, tag helper, Suggestor, lyric checks and saved songs. Use when the user types /sunotoolkit, or asks to open, install, update or reset the Suno song kit or Suno toolkit.
 ---
 
 # Open the Suno Song Kit
@@ -26,7 +26,7 @@ Each user gets their own copy, so their songs save to their own account and the 
 3. **If there's no copy:** publish a new artifact from files with:
    - `index.html` from `assets/index.html`
    - `rhymes.txt` from `assets/rhymes.txt`
-   - title: `Suno Song Kit (For 6.0)`
+   - title: `Suno Song Kit (For 6.1)`
    - icon: `music`
 
    Publish the files exactly as they are. Don't edit, rewrite or "improve" the page.
