@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="ssk-version" content="0.4.0">
+<meta name="ssk-version" content="0.5.0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suno Song Kit (For 6.1)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -257,7 +257,9 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
           <label for="hClip">The 15 seconds people will clip</label><input id="hClip" data-h="clip" placeholder="the post-chorus chant">
           <label for="hPlace">One place, person or time tied to the song</label><input id="hPlace" data-h="place" placeholder="the bathroom at her sister's wedding">
           <label for="hDetails">What you see, hear, smell, touch there</label><textarea id="hDetails" data-h="details" placeholder="Write for 6 minutes without fixing anything. Cracked phone screen, lemon cleaner smell, mascara on the sink..."></textarea>
-          <p class="small">Real things you can picture go in the verses. The feeling goes in the chorus.</p>
+          <label for="hUnsaid">The one thing never said out loud</label><input id="hUnsaid" data-h="unsaid" placeholder="I knew he was leaving a month before he did">
+          <label for="hQuote">Something they actually said, word for word</label><input id="hQuote" data-h="quote" placeholder="&quot;You always make it about you.&quot;">
+          <p class="small">Real things you can picture go in the verses. The feeling goes in the chorus. What was never said is often the best line in the song.</p>
           <label for="hDialect">Accent, dialect or slang (leave blank for plain everyday words)</label><input id="hDialect" data-h="dialect" placeholder="light Appalachian, dropped g's, words like holler and reckon">
           <label for="hJobs">Each section's job (one line each)</label><textarea id="hJobs" data-h="jobs" placeholder="V1 = how it broke&#10;Pre = years of faking it&#10;Chorus = the answer&#10;V2 = what they called her&#10;Bridge = she won't heal"></textarea>
         </div>
@@ -429,11 +431,12 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
         <option value="">A fresh idea (anything goes)</option>
         <option value="story">Story pass: every section does its job and moves forward</option>
         <option value="image">Image pass: real details and fresh comparisons</option>
+        <option value="soul">Soul pass: show, don't name, and kill the obvious lines</option>
         <option value="words">Word pass: cliches, AI words, filler, plain talk</option>
         <option value="sound">Sound pass: stresses, syllables, line lengths</option>
         <option value="rhyme">Rhyme pass (do this last): fresher rhymes, meaning stays</option>
       </select>
-      <p class="small">Revising? Go in this order: story, images, words, sound, rhyme. Each pass only fixes its one thing.</p>
+      <p class="small">Revising? Go in this order: story, images, soul, words, sound, rhyme. Each pass only fixes its one thing.</p>
       <label for="sgHint">What you're looking for (optional)</label>
       <textarea id="sgHint" style="min-height:70px" placeholder="Leave it blank and Claude makes the call. Or: angrier, more internal rhyme, a twist at the end..."></textarea>
       <p class="note-bold">Each suggestion uses your normal Claude usage, the same as sending a message in a chat.</p>
@@ -558,7 +561,7 @@ details.fusion summary{cursor:pointer;font:700 18px "Bricolage Grotesque",sans-s
 
 </main>
 
-<footer class="credit"><span>Suno Song Kit (For 6.1), version 0.4.0</span><span>Created by Christopher Rowe, zombieradish@gmail.com</span></footer>
+<footer class="credit"><span>Suno Song Kit (For 6.1), version 0.5.0</span><span>Created by Christopher Rowe, zombieradish@gmail.com</span></footer>
 
 <script>
 {
@@ -845,7 +848,7 @@ function drawChat(){
   const box = $('msgs');
   if(!cur.chat.length){
     box.innerHTML = '<div class="empty"><p>Try one of these, or ask anything.</p>' +
-      ['Ask me questions to fill in the Heart of the song', 'Walk me through the 6-minute details exercise', 'Give me 5 title ideas that could be the hook', 'Help me finish my verse without changing what I already wrote', 'Which of my lines feel weakest, and why?']
+      ['Run the soul interview with me', 'Ask me questions to fill in the Heart of the song', 'Walk me through the 6-minute details exercise', 'Give me 5 title ideas that could be the hook', 'Help me finish my verse without changing what I already wrote', 'Which of my lines feel weakest, and why?']
         .map(t => `<button data-try="${esc(t)}">${esc(t)}</button>`).join('') + '</div>';
     return;
   }
@@ -863,7 +866,7 @@ $('msgs').addEventListener('click', e => {
 
 function heartText(){
   const h = cur.heart || {};
-  const rows = [['This is the song for when', h.premise], ['What people will say about themselves', h.wear], ['Title / hook phrase', h.hook], ['The 15 seconds to clip', h.clip], ['Place, person or time', h.place], ['Real details (see, hear, smell, touch)', h.details], ['Section jobs', h.jobs], ['Accent, dialect or slang', h.dialect || 'none: plain everyday language']];
+  const rows = [['This is the song for when', h.premise], ['What people will say about themselves', h.wear], ['Title / hook phrase', h.hook], ['The 15 seconds to clip', h.clip], ['Place, person or time', h.place], ['Real details (see, hear, smell, touch)', h.details], ['Never said out loud', h.unsaid], ['Words they actually said', h.quote], ['Section jobs', h.jobs], ['Accent, dialect or slang', h.dialect || 'none: plain everyday language']];
   const filled = rows.filter(r => r[1] && r[1].trim());
   return filled.length ? filled.map(r => r[0] + ': ' + r[1].trim()).join('\n') : '(not filled in yet. If you need it to write well, ask the writer about it.)';
 }
@@ -904,7 +907,27 @@ Words to avoid: everyday language unless told otherwise. No old-timey words (the
 
 Accents and slang: only if the Heart of the song asks for it. Then: grammar and word choice over spelling, spell only a few key words phonetically, stay consistent. Appalachian: a-comin', "he come", might could, ain't, holler, reckon, yonder, fixin' to. Rap: regional, current slang, real specific places and objects, never fake a life, respect the dialect, no brand names unless asked.
 
-Natural verses: a verse is one moment told in order, like telling a friend what happened. Lines connect (so, but, then, 'cause). Work in pairs: setup, payoff. Verse 2 moves time forward or raises stakes, never repeats verse 1. Keep one point of view, one tense and a clear "you" per section. Mix line lengths, strongest line first, end the verse leaning into the next section. Never bend word order for a rhyme ("the night so cold", "the love I have so true").`;
+Natural verses: a verse is one moment told in order, like telling a friend what happened. Lines connect (so, but, then, 'cause). Work in pairs: setup, payoff. Verse 2 moves time forward or raises stakes, never repeats verse 1. Keep one point of view, one tense and a clear "you" per section. Mix line lengths, strongest line first, end the verse leaning into the next section. Never bend word order for a rhyme ("the night so cold", "the love I have so true").
+
+Soul method (use it every time you write or fix lyrics):
+- The feeling comes from real details, not from likely words. If the Heart of the song is thin, ask the soul interview first: the exact moment, one object in the room, the thing never said out loud, what they wish they'd said, where they feel it in the body, a small habit, words someone actually said. For a made-up character, invent those details yourself before writing.
+- At least one real detail (an object, place, number, habit or quote) in every verse.
+- Feeling map: the emotion changes from section to section (numb, then cracks, then the truth, then anger, then the turn). The bridge is where it turns.
+- Show, don't name. No sad, broken, lonely, hurt, pain, empty or heartbroken in the verses. Show it with an action, an object, the body, or an exact number or time. The chorus can say it plainly.
+- Kill the first draft: for the title line, each verse's first line and the bridge, think of 5 versions and throw out the first 3. The first ideas are the ones every song already used.
+- Genre voice: write the way the genre talks. Country is plain-spoken with a twist, blues turns pain into a joke or a brag, emo confesses the embarrassing detail, metal ties a huge image to one human wound, rap lands real specifics and double meanings, gospel tells before and after, dark pop says brutal things sweetly.
+- Subtext: leave one thing unsaid. Don't explain a line the line before already showed.
+- Soul check before you answer: could this line be in a thousand other songs? If yes, rewrite it.
+
+No conflicts (Suno averages words that fight into mush):
+- Contrast is fine, conflict is not. Tie every opposite to a place: "whispered verses, belted chorus", never "whispered and belted".
+- Say what changes, not "more energy": drums go double-time, bass doubles the kick, guitars open up, choir joins.
+- The style box gives the overall arc. Tags give the moments, using the same words as the style.
+- One tempo and one meter unless the change is planned. Name both in the style ("half-time verses into double-time choruses") and tag the exact spot, like [Seamless Acceleration 140>170 BPM].
+- Texture words agree: not lo-fi and crisp, not dry and drenched, unless they're for different parts. Name the lo-fi texture (vinyl crackle, tape hiss).
+- One job and one delivery cue per section (whisper OR rap OR belt). Don't tag anything that's in the Exclude box.
+
+Length: if the writer gave no length, suggest one. Viral-first pop, hip-hop and punk 2:30-3:00, most songs 3:00-3:30, ballads, metal and club tracks 3:30-4:00. Default 3:30. Cut whole sections that repeat a job instead of padding.`;
 
 async function sendChat(text){
   if(chatBusy || !text.trim()) return;
@@ -1514,6 +1537,7 @@ async function suggest(refresh){
   const passJobs = {
     story: 'This is a STORY PASS only. Make sure each section does one job and moves the story forward, verse 2 goes somewhere new, the point of view, tense and "you" stay clear, and lines connect like someone telling what happened. Leave the images, words and rhymes as close to the original as you can.',
     image: 'This is an IMAGE PASS only. Swap vague or abstract lines for real things you can see, hear, smell or touch from this song\'s world, and make any comparison fresh and earned (verb metaphors first, no mixed images, one or two per section). Keep the story, structure and rhyme scheme.',
+    soul: 'This is a SOUL PASS only. Find lines that name a feeling (sad, broken, lonely, hurt, empty) and show it instead with an action, an object, the body or an exact number. Find lines that could be in a thousand other songs, think of 5 versions, throw out the first 3 and keep the one that surprises but stays clear. Use real details from the Heart of the song. Leave one thing unsaid instead of explaining it. Keep the story, structure and rhyme scheme as close as you can.',
     words: 'This is a WORD PASS only. Remove cliches, worn phrases, AI-sounding words, old-timey words, filler and backwards word order. Use everyday words the singer would actually say. Keep the story, images and structure.',
     sound: 'This is a SOUND PASS only. Fix stresses so meaning words land on strong beats and held notes, trim lines that are too long for the tempo, vary line lengths, and end hook lines on open vowels. Change as few words as you can.',
     rhyme: 'This is a RHYME PASS, the last pass. Freshen worn rhymes using near rhymes, assonance or consonance. Perfect rhymes in the chorus, looser ones elsewhere. Never bend the meaning or the word order to reach a rhyme, and never make a line weaker for a rhyme. Change as few words as you can.'
@@ -1617,6 +1641,18 @@ function styleCheck(){
     });
   });
   for(const w in missAll) warn(`Your tags ask for ${w} (in ${missAll[w].map(n => '[' + n + ']').join(', ')}), but your style box never mentions it. Add it to the style, or Suno may ignore those tags.`);
+  // tempo, texture and delivery conflicts (file 00, No conflicts)
+  const bpms = [...new Set((s.match(/\d{2,3}\s*bpm/g) || []).map(b => parseInt(b)))];
+  if(bpms.length > 1 && !/into|speed|slow|accelerat|>|half-time|double-time|switch|then/.test(s))
+    bad(`Your style box has ${bpms.length} tempos (${bpms.join(', ')} BPM) with no plan for the change. Say where it changes, like "half-time verses into double-time choruses", or pick one.`);
+  if(/lo-?fi/.test(s) && /crisp|polished|glossy|pristine|radio-ready/.test(s))
+    warn('Your style asks for lo-fi and crisp or polished at once. Pick one, or tie each one to a different part.');
+  if(/lo-?fi/.test(s) && !/crackle|tape|hiss|cassette|warble|vinyl|dusty/.test(s))
+    warn('Your style says lo-fi but names no texture. Lo-fi alone can come out too clean. Try vinyl crackle, tape hiss or cassette warble.');
+  (cur.lyrics.match(/\[[^\]]*\]/g) || []).forEach(tag => {
+    const found = ['whisper','rap','belt','scream','spoken','growl'].filter(w => new RegExp('\\b' + w + '(s|ed|ing|ped|ping|per)?\\b').test(tag.toLowerCase()));
+    if(found.length > 1) warn(`${tag} asks for ${found.join(' and ')} at once. Give each section one delivery.`);
+  });
   // exclude vs everything
   exItems().forEach(x => {
     const re = new RegExp('\\b' + x.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + '\\b');
@@ -1631,12 +1667,13 @@ function styleCheck(){
 const wornPairs = [['fire','desire'],['heart','apart'],['heart','start'],['pain','rain'],['night','light'],['soul','whole'],['love','above'],['eyes','lies'],['tears','years'],['fly','sky'],['forever','together'],['cry','goodbye'],['true','you'],['me','free'],['day','away'],['alone','stone'],['high','sky'],['dream','seem']];
 const openers = ['here i am','in the dark of night','in the dead of night','once upon a time'];
 const vague = ['things','something','everything','feelings','stuff'];
+const namedFeel = ['sad','sadness','broken','lonely','loneliness','hurt','hurting','pain','empty','emptiness','heartbroken','heartbreak','depressed','miserable'];
 const generic = ['good','bad','sad','big','small','walking','sitting','food','shirt','shoes','dress','smile'];
 const stop = new Set('the a an and but or of to in on at for with from by as than that if is are was were be been it its i im i\'m me my you your yeah oh ooh na la we our they them he she his her this so just like all now no not dont don\'t can cant can\'t will got get up down out what when who where how there here one'.split(' '));
 const wornPhrases = ['break my heart','broke my heart','heart of stone','heart of gold','cold as ice','tears like rain','like a bird','on top of the world','a million miles','end of the road','set me free','take my breath away','rise above','thick and thin','meant to be','rest is history','heart on my sleeve','light at the end'];
 const aiTropes = ['neon','ember','embers','shimmer','shimmering','glimmer','flicker','flickering','tapestry','symphony','kaleidoscope','labyrinth','odyssey','serenade','velvet','ethereal','celestial','crystalline','luminous','radiant','echoes of','whispers of','shadows of','in the silence','lost in the moment','dancing in the rain','chasing dreams','stars align','written in the stars','fading away','shattered','rise from the ashes','ignite','unbreakable','journey','destiny','embrace','unleash','soar','eternal','infinite','boundless'];
 const archaic = ['thee','thou','thy','thine',"'tis",'tis',"o'er",'ere','nigh','alas','behold','whilst','hath','doth'];
-const humanList = [['hum','Hum: the chorus sticks after one listen, even with no music.'],['caption','Caption: there\'s at least one line someone would post.'],['clip','Clip: the best 15 seconds work on their own.'],['stranger','Stranger: it makes sense to someone who doesn\'t know the backstory.'],['aloud','Read it out loud: no tongue twisters, and the stresses land on the beat.'],['weird','One or two things are weird and yours.'],['figures','Every comparison earns its place, fits the singer\'s world, and no images get mixed.'],['flow','Read each verse out loud like you\'re telling a friend. It sounds like talking, and verse 2 goes somewhere new.']];
+const humanList = [['hum','Hum: the chorus sticks after one listen, even with no music.'],['caption','Caption: there\'s at least one line someone would post.'],['clip','Clip: the best 15 seconds work on their own.'],['stranger','Stranger: it makes sense to someone who doesn\'t know the backstory.'],['aloud','Read it out loud: no tongue twisters, and the stresses land on the beat.'],['weird','One or two things are weird and yours.'],['figures','Every comparison earns its place, fits the singer\'s world, and no images get mixed.'],['flow','Read each verse out loud like you\'re telling a friend. It sounds like talking, and verse 2 goes somewhere new.'],['thousand','No key line could be in a thousand other songs (title line, first verse line, bridge).'],['detail','Every verse has a real detail: an object, a place, a number, a habit or words someone said.'],['moves','The feeling changes from verse to chorus to bridge.'],['unsaid','One thing is left unsaid for the listener to fill in.']];
 function feelCheck(){
   const {lines, secs:ss} = parseSong(cur.lyrics);
   const out = [];
@@ -1663,6 +1700,10 @@ function feelCheck(){
       if(/\b(i|i'm|im)\s+(feel|felt|am|was|'m)?\s*(so\s+|really\s+)?(sad|lonely|lost|broken|empty|hurt|happy|bad|alone|scared|angry)\b/.test(l))
         say('', `"${lines[i].trim()}" tells the feeling. Show it with something we can picture instead.`);
     });
+    if(isVerse){
+      const named = namedFeel.filter(w => sec.sung.some(i => new RegExp('\\b' + w + '\\b').test(lines[i].replace(/\(.*?\)/g,'').toLowerCase())));
+      if(named.length) say('', `[${sec.name}] names the feeling (${named.join(', ')}). Verses hit harder when they show it: an action, an object, the body, an exact number.`);
+    }
     if(vagueHit.size) say('', `[${sec.name}] uses vague words (${[...vagueHit].join(', ')}). Put a real detail there.`);
     if(genHit.size) say('', `[${sec.name}] uses generic words (${[...genHit].join(', ')}). Try a stronger verb or a sharper word.`);
     if(isVerse){
@@ -1737,7 +1778,7 @@ function feelCheck(){
   if(chorusN === 0 && lastSections.length) say('', 'No [Chorus] or [Hook] section found. The hook needs a home.');
   if(chorusN >= 2 && !after2.some(n => /bridge|break|instrumental|solo|drop|interlude|verse 3/i.test(n))) say('', 'Nothing new happens after the second chorus. Add a bridge, breakdown, instrumental or a different third verse.');
   if(chorusN > 4) say('', `The chorus shows up ${chorusN} times. More than about 3 can feel padded.`);
-  if(t > 255) say('', `The song runs about ${fmt(t)}. Most hits stay at 4:15 or less.`);
+  if(t > 210) say('', `The song runs about ${fmt(t)}. Our usual cap is about 3:30 (2:30-3:00 for viral songs, up to 4:00 for ballads, metal and club tracks). Look for a section that repeats a job and cut it.`);
   if(!out.length) out.push({c:'good', t:'No feel problems found. Now check the list below and trust your ears.'});
   $('fcheck').innerHTML = out.map(o => `<div class="flag ${o.c}">${esc(o.t)}</div>`).join('');
   $('humanChecks').innerHTML = humanList.map(([k,txt]) => `<label><input type="checkbox" data-hc="${k}"${cur.checks[k] ? ' checked' : ''}> ${esc(txt)}</label>`).join('');
