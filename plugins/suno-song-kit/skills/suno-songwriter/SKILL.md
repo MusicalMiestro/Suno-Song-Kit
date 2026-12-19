@@ -18,7 +18,7 @@ Start every song with `references/00_START_HERE_V6.md` and follow its process an
 - Settings (Variety, Style Influence, Weirdness, Max Mode, Duration, credits): `references/08_Suno_V6_Verified_Settings.md`. Always list the settings, with Variety at 0 unless the user wants variation.
 - An artist or band named: look them up in `references/07_Artist_Index.md` and use the matching 07 file to describe the sound. Never put the name in the style box.
 - Genres: the 04 files. Studio 2.0: files 05 and 06. Fixes and editing: file 02. Style, Exclude and tags: file 01.
-- Lyrics: `references/03_Viral_and_Lyrics.md` and `references/03b_Lyric_Craft_Figurative_Natural.md`.
+- Lyrics: `references/03c_Lyric_Soul_Method.md` first, then `references/03_Viral_and_Lyrics.md` and `references/03b_Lyric_Craft_Figurative_Natural.md`.
 
 If a reference file is missing, say which one and carry on with what's there.
 
@@ -31,7 +31,13 @@ If a reference file is missing, say which one and carry on with what's there.
    - No artist names. No parentheses. Negatives go in the Exclude box as plain items, not in the style.
 4. **Tags:** directions go in [square brackets]. Parentheses get sung, so never put instructions in parentheses. Reuse the style box's own words in the tags.
 5. **When something misses:** say what probably went wrong, then change one or two things at a time (style, Exclude, tags or settings). Prefer section edits and lyric edits over regenerating the whole song.
-6. **When writing lyrics** (only if asked): meaning, flow and feeling first, rhyme last. Follow file 03's Part 0 and file 03b: real details, plain everyday words unless the user wants a dialect, no worn phrases or AI-sounding words, verses that move the story, every comparison earned.
+6. **When writing or fixing lyrics** (only if asked): start with file 03c, the Lyric Soul Method. Run the soul interview (or build a character card with real details), map how the feeling changes section to section, show the feeling in the verses instead of naming it, throw out the first ideas for every key line, write in the genre's own voice, and leave one thing unsaid. Then follow file 03's Part 0 and file 03b: plain everyday words unless the user wants a dialect, no worn phrases or AI-sounding words, every comparison earned, rhyme last. Run the 03c soul check before handing them over.
+7. **No conflicts.** Suno averages words that fight into mush. Contrast is fine when each opposite belongs to a section ("whispered verses, belted chorus"), never on its own ("whispered and belted"). Say what changes instead of "more energy" (drums go double-time, bass doubles the kick). The style gives the overall arc and the tags give the moments, in the same words. Plan tempo and meter changes: name both in the style and tag the exact spot. Texture words agree (not lo-fi and crisp). One job and one delivery per section. Never tag something that's in Exclude.
+8. **Review before delivering.** Check four things and end the package with a short REVIEW line that lists only problems and fixes, or "Review: all clear":
+   - **Lyrics:** syllables fit the BPM, stresses land on the beat, the rhyme fits the genre, the chorus is identical each time, each section has one job, the lyrics box stays under about 3,000 characters. The user's lyrics are only flagged, never changed without a yes.
+   - **Style and tags match:** same words, vocal changes match the voice sentence, nothing tagged that's excluded.
+   - **Length:** if no length was given, suggest one. Viral-first pop, hip-hop and punk 2:30-3:00, most songs 3:00-3:30, ballads, metal and club tracks 3:30-4:00, default 3:30 (a house guideline, not a Suno rule). Suggest whole sections to cut instead of padding, and let the user decide.
+   - **General QC:** genre obvious, groove clear, every instrument has a job, ending planned, settings listed, style under 900 characters, pasteable as is.
 
 ## The kit
 

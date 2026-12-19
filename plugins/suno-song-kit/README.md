@@ -1,6 +1,6 @@
 # Suno Song Kit (For 6.1)
 
-Version 0.4.0. Created by Christopher Rowe, zombieradish@gmail.com
+Version 0.5.0. Created by Christopher Rowe, zombieradish@gmail.com
 
 Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Kit. The first time, it makes the copy in your Claude account. After that, it just reopens it.
 
@@ -12,7 +12,7 @@ Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Ki
 4. **Exclude:** tick boxes for the things that keep sneaking in
 5. **Tags:** an energy map and section tags, without touching your words
 6. **Suggestor:** suggestions for the whole song, one section or picked lines, with revision passes and red marks on what changed
-7. **Check:** style vs. tags vs. Exclude, a feel check (cliches, AI-sounding words, flat verses), and a red-pen syllable check
+7. **Check:** style vs. tags vs. Exclude (including tempo, texture and delivery conflicts), a feel check (cliches, AI-sounding words, verses that name the feeling instead of showing it, songs that run long), and a red-pen syllable check
 8. **Versions and notes:** saved versions and notes on each Suno run
 
 Plus **Rhymes** (perfect, two- and three-syllable and near rhymes, sorted into 1, 2, 3 and 4+ syllable piles, plus My words for your own slang) and **My songs** (songs grouped by artist and album, with artist profiles).

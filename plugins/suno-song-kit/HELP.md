@@ -1,6 +1,6 @@
 # Suno Song Kit (For 6.1): Help
 
-Version 0.4.0
+Version 0.5.0
 Created by Christopher Rowe, zombieradish@gmail.com
 
 This guide covers everything in the kit: how to install it, what every tab does, a full walkthrough from idea to Suno, and what to do when something goes wrong.
@@ -98,6 +98,8 @@ This is the most important page in the kit. Fill it in before you write. Claude 
 - **The 15 seconds people will clip.** Usually the chorus or a post-chorus chant.
 - **One place, person or time tied to the song.** Somewhere real.
 - **What you see, hear, smell and touch there.** Write for 6 minutes without fixing anything. These real details go in your verses.
+- **The one thing never said out loud.** What you (or the character) never admitted. It's often the best line in the song.
+- **Something they actually said, word for word.** Real quotes sound like real life.
 - **Accent, dialect or slang.** Leave it blank for plain everyday words. Fill it in for things like "light Appalachian, words like holler and reckon" or "current Atlanta slang."
 - **Each section's job.** One line each: "V1 = how it broke. Chorus = the answer. Bridge = she won't heal."
 
@@ -107,8 +109,9 @@ Loose ideas, titles, lines you might use. Notes never go to Suno.
 **Ask Claude (the chat)**
 - Claude can see your lyric sheet, notes, Heart of the song, style box, Exclude list and the artist profile.
 - **It won't change your words unless you ask it to.**
+- When it writes lyrics, it follows the **Lyric Soul Method**: real details from your Heart of the song, a feeling that changes from section to section, verses that show the feeling instead of naming it, and no first-idea lines that could be in a thousand other songs. If your Heart of the song is thin, it asks you questions first.
 - Under each answer: **Add to notes**, **Add to lyric sheet** or **Copy**.
-- Starter buttons appear when the chat is empty, like "Ask me questions to fill in the Heart of the song" and "Walk me through the 6-minute details exercise."
+- Starter buttons appear when the chat is empty, like "Run the soul interview with me," "Ask me questions to fill in the Heart of the song" and "Walk me through the 6-minute details exercise."
 - Press Enter to send, Shift+Enter for a new line. **Clear chat** wipes the chat for this song.
 - Each message uses your normal Claude usage, the same as a regular chat.
 
@@ -181,11 +184,12 @@ For when you're stuck.
    - **A fresh idea** (anything goes)
    - **Story pass:** every section does its job and moves the story forward
    - **Image pass:** real details and fresh comparisons
+   - **Soul pass:** lines that name a feeling get shown instead, and lines that could be in any song get rewritten
    - **Word pass:** cliches, AI-sounding words, filler, plain talk
    - **Sound pass:** stresses, syllables, line lengths
    - **Rhyme pass:** fresher rhymes without bending the meaning. Do this one last.
 
-   When revising, go in that order: story, images, words, sound, rhyme.
+   When revising, go in that order: story, images, soul, words, sound, rhyme.
 3. **What you're looking for** (optional): "angrier," "a twist at the end," "more internal rhyme." Leave it blank and Claude makes the call.
 4. Press **Suggest.** The suggestion shows on the right. **Words and tags that changed are in red.** A "why" line explains the change.
 5. **Refresh suggestion** gives a completely different take, not a small edit.
@@ -206,6 +210,7 @@ Catches the things that confuse Suno:
 - Tags so long Suno might sing them
 - The same thing in both your Exclude list and your style or tags
 - Instrumental ticked while your tags ask for singing
+- **Conflicts:** two tempos in the style with no plan for the change, lo-fi plus crisp or polished, lo-fi with no texture named, or two deliveries in one tag (whisper and rap at once)
 
 **Feel check**
 Checks meaning, flow and feeling. Rhyme comes last.
@@ -213,7 +218,7 @@ Checks meaning, flow and feeling. Rhyme comes last.
 - Cliche openers ("Here I am"), worn-out phrases ("break my heart," "set me free") and worn rhyme pairs (fire/desire)
 - AI-sounding words (neon, ember, tapestry, "echoes of," "stars align")
 - Vague words (things, everything) and generic words (sad, good, smile)
-- Lines that tell the feeling instead of showing it ("I feel so lost")
+- Lines that tell the feeling instead of showing it ("I feel so lost"), and verses that name a feeling at all (sad, broken, lonely, empty)
 - Three or more "like" comparisons stacked in one section
 - Old-timey words (thee, 'tis) unless your Heart of the song asks for them
 - "I do believe" filler, and backwards word order bent for a rhyme ("the night so cold")
@@ -221,9 +226,9 @@ Checks meaning, flow and feeling. Rhyme comes last.
 - Every line in a verse starting the same way, or all the same length
 - Verse 2 repeating verse 1
 - The hook missing from the chorus's first or last line, or a chorus that's too long
-- Timing: first chorus after about 1:00, nothing new after the second chorus, the chorus showing up too many times, or a song over 4:15
+- Timing: first chorus after about 1:00, nothing new after the second chorus, the chorus showing up too many times, or a song over about 3:30 (our usual cap: 2:30-3:00 for viral songs, up to 4:00 for ballads, metal and club tracks)
 
-**Things only you can judge:** a tick list for the hum test, a quotable caption line, the clip working alone, making sense to a stranger, reading it out loud, comparisons that earn their place, and verses that sound like talking.
+**Things only you can judge:** a tick list for the hum test, a quotable caption line, the clip working alone, making sense to a stranger, reading it out loud, comparisons that earn their place, verses that sound like talking, no key line that could be in a thousand other songs, a real detail in every verse, a feeling that moves, and one thing left unsaid.
 
 **Lyric check (the red pen)**
 - Every sung line gets a syllable count. Red means Suno will probably rush it at this tempo.
@@ -279,14 +284,14 @@ Everything grouped by artist, then album. Search by title, artist or album. Clic
 ## 6. A full walkthrough: idea to Suno
 
 1. **New song.** Name it, and set the artist and album on My songs. Fill in the artist profile if it's a new artist.
-2. **Heart of the song.** Fill in every box you can. Use the chat's "Ask me questions to fill in the Heart of the song" if you're stuck.
+2. **Heart of the song.** Fill in every box you can. Use the chat's "Run the soul interview with me" if you're stuck.
 3. **Plan length.** Pick a genre layout close to what you want and set your target length.
 4. **Write.** Draft the lyrics on the lyric sheet. Ask the chat for help when you need it. It won't touch your words unless you ask.
 5. **Style.** Write the style box, or build one with the Fusion maker. Pick a settings preset.
 6. **Exclude.** Tick anything you've had trouble with before.
 7. **Tags.** Set the energy map, push it into the tag picks, choose voices and instruments, then add the tags.
 8. **Check.** Fix the style and tag clashes first, then the Feel check, then the red pen. Go through the "only you can judge" list.
-9. **Suggestor** (optional). Run passes on weak spots: story, then images, words, sound, rhyme.
+9. **Suggestor** (optional). Run passes on weak spots: story, then images, soul, words, sound, rhyme.
 10. **Save a version,** then **Copy all for Suno** and paste each part into Suno.
 11. **Listen.** Write what happened in **Suno run notes.** Change one or two things at a time (style, Exclude, tags or settings), and use Suno's section and lyric edits instead of regenerating the whole song.
 
@@ -301,6 +306,9 @@ Everything grouped by artist, then album. Search by title, artist or album. Clic
 - **Variety 0** keeps your style exactly as written.
 - **Max Mode** for songs over about 2 minutes, covers, or when consistency matters. It costs more credits.
 - **Lyrics box:** 5,000 characters.
+- **No conflicts.** Contrast is fine when each opposite belongs to a different section ("whispered verses, belted chorus"). Opposites with no place ("whispered and belted") get averaged into mush.
+- **Say what changes,** not "more energy": drums go double-time, bass doubles the kick, the choir joins.
+- **Tempo or meter changes:** name both in the style and tag the exact spot.
 - Tags and styles tip the odds. They don't force anything. Suno is still guessing.
 
 ---
@@ -369,6 +377,7 @@ Press Undo right away, or go to Versions and notes and restore "Before a Suggest
 
 ## 12. Version history
 
+- **0.5.0:** the Lyric Soul Method (soul interview, show don't name, kill the first draft, genre voice, subtext, soul check), two new Heart of the song boxes, a Soul pass in the Suggestor, no-conflict rules and checks, and a 3:30 length cap in the Feel check.
 - **0.4.0:** updated for Suno v6.1: new model menu (v6.1 first), new Weirdness defaults (30-40% normal, 40-50% fusions), Copy all now follows Suno's page order, and the chat knows the tested pitfalls and the new ending.
 - **0.3.0:** this help guide, version and credit added to the kit, plugin and readme.
 - **0.2.0:** rhyme dictionary built on install and loaded in small pieces, rhymes grouped by syllable count, three-syllable rhymes, My words, the rhyme builder, and the songwriter skill.
@@ -376,5 +385,5 @@ Press Undo right away, or go to Versions and notes and restore "Before a Suggest
 
 ---
 
-Suno Song Kit (For 6.1), version 0.4.0
+Suno Song Kit (For 6.1), version 0.5.0
 Created by Christopher Rowe, zombieradish@gmail.com
