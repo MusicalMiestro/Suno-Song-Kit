@@ -5,7 +5,7 @@ Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail
 ## Install in Claude Code
 
 ```
-/plugin marketplace add MusicalMiestro/suno-song-kit-6-0
+/plugin marketplace add MusicalMiestro/Suno-Song-Kit
 /plugin install suno-song-kit@suno-song-kit-marketplace
 ```
 
