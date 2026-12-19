@@ -49,7 +49,11 @@ When everything's ready, one button copies the whole package so you can paste it
 
 ## 2. Installing and opening it
 
-1. Install the plugin in Claude (open the `.plugin` file and press the install button).
+1. Install the plugin in Claude. Either open the `.plugin` file and press the install button, or in Claude Code run:
+   ```
+   /plugin marketplace add MusicalMiestro/Suno-Song-Kit
+   /plugin install suno-song-kit@suno-song-kit-marketplace
+   ```
 2. In any chat, type **/sunotoolkit**. Depending on your app it may show up as **/suno-song-kit:sunotoolkit**. Either one works.
 3. The first time, Claude makes your own copy of the kit and opens it. This takes a minute.
 4. After that, /sunotoolkit just reopens your copy.

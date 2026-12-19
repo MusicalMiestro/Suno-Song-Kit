@@ -2,13 +2,37 @@
 
 Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail.com
 
+Version 0.5.0
+
 ## Install in Claude Code
 
+In a Claude Code chat:
+
 ```
-/plugin marketplace add MusicalMiestro/suno-song-kit-6-0
+/plugin marketplace add MusicalMiestro/Suno-Song-Kit
 /plugin install suno-song-kit@suno-song-kit-marketplace
 ```
 
+Or in your terminal:
+
+```
+claude plugin marketplace add MusicalMiestro/Suno-Song-Kit
+claude plugin install suno-song-kit@suno-song-kit-marketplace
+```
+
 Then type `/sunotoolkit`.
+
+## Update to a new version
+
+```
+/plugin marketplace update suno-song-kit-marketplace
+```
+
+Then type `/sunotoolkit` again. Claude offers to update your copy of the kit, and your saved songs stay safe.
+
+## What's in this repo
+
+- `.claude-plugin/marketplace.json`: the marketplace file Claude Code reads when you add this repo
+- `plugins/suno-song-kit/`: the plugin itself (the kit page, the songwriter skill and the rhyme builder)
 
 The plugin's own guide is in [plugins/suno-song-kit/HELP.md](plugins/suno-song-kit/HELP.md).
