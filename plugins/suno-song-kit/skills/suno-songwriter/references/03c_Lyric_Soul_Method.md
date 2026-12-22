@@ -8,7 +8,7 @@ Goes with 03_Viral_and_Lyrics.md (hooks, structure, syllable math) and 03b_Lyric
 1. Getting the real details from a person (Part A), because real life is the one thing a model can't predict.
 2. Making the writer throw out the first, most obvious ideas (Part D).
 
-Order of work: A interview, B feeling map, then write with C, D, E and F, then run the G soul check.
+Order of work: A interview, B feeling map, then write one section at a time with H (backwards) and I (plain talk before rhyme), using C, D, E and F as you go. Finish with the G soul check.
 
 ---
 
@@ -148,6 +148,7 @@ Answer yes or no. Any "no" means rewrite that part before delivering. This is pa
 6. **Is there one thing left unsaid** for the listener to fill in (Part F)?
 7. **Read it out loud.** Would a real person say it this way? (03b H1)
 8. **Is there one line someone would put in a caption?** (file 03, quote test)
+9. **Does every rhymed line pass the no-rhyme test?** (Part I, step 5)
 
 Also run the 03b quick check (cliches, AI glow words, filler) and file 03 Part 0.
 
@@ -162,3 +163,69 @@ Also run the 03b quick check (cliches, AI glow words, filler) and file 03 Part 0
 - The soul interview, feeling map, kill-the-first-draft rule, genre voice table and soul check are **(craft judgment)**, built from common songwriting practice and this project's lyric files. Treat them as working methods, not proven rules.
 
 Added December 2026.
+
+---
+
+## Part H: Work backwards
+
+Write one section at a time, from its last line up. Chorus first, then verse 1, verse 2 and the bridge.
+
+1. **Scene bank.** List 10-20 small moments you could film, starting with real ones from the interview. Use 2 or 3 per verse.
+2. **Last line.** Offer 3-5. The user picks. It has to be true and easy to picture. It's never picked because it rhymes.
+3. **Plain talk.** Say the section in plain sentences with no rhymes (Part I, steps 1 and 2).
+4. **The lines above it.** Cut the plain version into lines that build to the last one. The first line has to grab people too. Don't give the last line away early.
+5. **Rhyme.** Last, and only if it helps (Part I, steps 4 and 5).
+6. **Weak lines.** Offer 2 or 3 choices for any line that feels generic.
+7. **Lock it.** Once the user likes a section, leave it alone unless they ask.
+
+**Using another song or artist as a guide:** borrow the section order, how the feeling builds and how dense the rhymes are. Never copy or reword a line, title or hook, and never put the name in the style box. If you don't know the song well, say so and don't guess.
+
+---
+
+## Part I: Plain talk before rhyme
+
+**The problem:** if an AI writes meaning and rhyme at the same time, the rhyme wins. It picks the rhyme word, then makes up a line to reach it. Telling it "rhyme last" isn't enough. The rhyme has to be a separate step.
+
+**Do these in order, and show the user step 1 before going on:**
+
+1. **Talk it.** Write the section as 3-6 plain sentences, like a voicemail to a friend. No rhymes, no line breaks, no comparisons. If it's boring here, get a better detail. A rhyme won't save it.
+2. **Get a yes.** Ask the user: "Is that what happened? What's missing?" Their fix is usually the best line in the song, so keep their words.
+3. **Cut it into lines.** Trim to the syllable range. Keep the word order a person would use.
+4. **Look for rhymes that are already there.** Check the words in the talk version first, then near rhymes. Move a line or swap one plain word. Don't add a new idea just to rhyme.
+5. **The no-rhyme test.** For each rhymed line ask, "Would I still write this if it didn't have to rhyme?" If not, put the plain line back and let it go unrhymed.
+
+**Example (made up):**
+
+Rhyme first: "You left me standing in the rain / Now all I feel is endless pain." Nobody lives in that line.
+
+Talk version: "You said you'd call when you landed. It's a two-hour flight. I kept my ringer on all Tuesday. Now it's Thursday night."
+
+Cut into lines:
+```
+You said you'd call me when you landed
+It's a two-hour flight
+I kept my ringer on all Tuesday
+Now it's Thursday night
+```
+Flight and night were already in the story. It never says she's hurt.
+
+### Metaphors from the user's own life
+
+Don't start with "write a metaphor." Ask these, one at a time:
+
+1. What's a job, hobby or chore you know really well?
+2. What goes wrong in it? What breaks, sticks, leaks, burns or runs out?
+3. Which of those is most like this feeling?
+
+Use the plain words from answer 2. Someone who fixes cars might say "I keep turning the key and it just clicks" about a marriage. One per section is plenty. If the plain line hits harder, skip the metaphor.
+
+### When the user is stuck
+
+- **Ramble.** They talk or type for two minutes with no editing. Pull out their 5 best phrases word for word.
+- **Pick, don't write.** Offer 5 very different lines. They say yes, no or "close, but..." The "but" is the useful part.
+- **Fill in the blank.** "I knew it was over when ___." "I still haven't ___." "Nobody knows I ___."
+- **Say it badly.** Write the worst, most obvious version, then ask what's not true about it.
+
+**Who does what:** the user brings what happened and decides what feels true. The AI asks, sorts, gives choices and catches fake lines. It can't feel whether a line is right, so it shouldn't claim to.
+
+**(craft judgment)** Parts H and I are working methods, not proven rules.

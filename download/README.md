@@ -1,6 +1,6 @@
 # Download
 
-`suno-song-kit.plugin` is the newest version of the Suno Song Kit (0.5.0).
+`suno-song-kit.plugin` is the newest version of the Suno Song Kit (0.52, beta).
 
 1. Download `suno-song-kit.plugin`.
 2. Open it in Claude and press **Install**.

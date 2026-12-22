@@ -19,8 +19,10 @@ Each user gets their own copy, so their songs save to their own account and the 
 1. **Look for the user's copy.** Use the Artifact tool to list the user's own artifacts and search for the title "Suno Song Kit". Only count artifacts the user owns.
 
 2. **If a copy exists:** read just the first 15 lines of it and find `<meta name="ssk-version" content="...">`.
+   - Versions count up by 0.01 (0.50, 0.51, 0.52), and 1.0 is the official release. Older copies used three-part numbers. Anything from 0.1.0 to 0.8.0 is **older** than 0.51.
    - Same version as `assets/index.html`: open it for the user (give the link, or open it with the Artifact tool if it can). Done.
-   - Older version, or no version tag: tell the user in one line that an update is ready and that their saved songs stay safe (they're stored in their account, not in the page). If they say yes, republish `assets/index.html` and `assets/rhymes.txt` over their copy (same slug, base_version from the listing), keep its title, then make sure its capabilities are declared (step 4), and build the dictionary (step 5) if their copy has no `words/` files. Then open it.
+   - Newer version than `assets/index.html`: just open it. Never publish the older page over it.
+   - Older version, or no version tag: tell the user in one line that an update is ready and that their saved songs stay safe (they're stored in their account, not in the page). If they say yes, republish `assets/index.html` and `assets/rhymes.txt` over their copy (same slug, base_version from the listing), keep its title, then make sure its capabilities are declared (step 4), and build the dictionary (step 5) if their copy has no `words/` files or is older than 0.51 (the rhyme files changed then). If they added words with the rhyme builder, ask for that list first so it goes back in. Then open it.
    - If there's more than one copy, use the most recent and mention the others.
 
 3. **If there's no copy:** publish a new artifact from files with:

@@ -2,11 +2,11 @@
 
 Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail.com
 
-Version 0.5.0
+Version 0.52 (beta)
 
 ## Download
 
-**[Download the Suno Song Kit](https://github.com/MusicalMiestro/Suno-Song-Kit/raw/main/download/suno-song-kit.plugin)** (always the newest version)
+**[Download the Suno Song Kit](https://github.com/MusicalMiestro/Suno-Song-Kit/releases/latest/download/suno-song-kit.plugin)** (always the newest version)
 
 Open the downloaded `suno-song-kit.plugin` file in Claude and press **Install**. Then type `/sunotoolkit`.
 

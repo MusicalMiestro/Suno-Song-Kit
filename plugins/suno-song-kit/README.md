@@ -1,27 +1,29 @@
 # Suno Song Kit (For 6.1)
 
-Version 0.5.0. Created by Christopher Rowe, zombieradish@gmail.com
+Version 0.52 (beta). Created by Christopher Rowe, zombieradish@gmail.com
 
 Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Kit. The first time, it makes the copy in your Claude account. After that, it just reopens it.
 
 ## What's in the kit
 
-1. **Write:** a notepad (lyric sheet, Heart of the song, notes) next to a Claude chat that can see your song
-2. **Plan length:** sections, bars and run time for your BPM
-3. **Style:** style box with a 900 character count, Suno v6.1 settings and presets, and a Fusion maker that writes the style for you
-4. **Exclude:** tick boxes for the things that keep sneaking in
-5. **Tags:** an energy map and section tags, without touching your words
-6. **Suggestor:** suggestions for the whole song, one section or picked lines, with revision passes and red marks on what changed
-7. **Check:** style vs. tags vs. Exclude (including tempo, texture and delivery conflicts), a feel check (cliches, AI-sounding words, verses that name the feeling instead of showing it, songs that run long), and a red-pen syllable check
-8. **Versions and notes:** saved versions and notes on each Suno run
-
-Plus **Rhymes** (perfect, two- and three-syllable and near rhymes, sorted into 1, 2, 3 and 4+ syllable piles, plus My words for your own slang) and **My songs** (songs grouped by artist and album, with artist profiles).
+1. **Songs:** every song by artist and album, with a profile for each artist
+2. **Write:** your lyrics, Heart of the song and notes on one side, and the tools on the other:
+   - **Chat** with Claude, which can see your song
+   - **Build backwards:** last line first, say it in plain words, cut it into lines, rhyme last if it helps
+   - **Suggestor:** ideas for the whole song, one section or a few lines, with changes in red
+   - **Ideas:** song and artist breakdowns, metaphors, good lines from your rambling, and more
+   - **Rhymes:** perfect, near and multi-syllable, plus your own slang
+3. **Structure:** song length for your BPM, an energy map and section tags
+4. **Sound:** turn a genre, an inspiration and a feeling into a style, plus the style box, Exclude box and Suno settings, with a Fusion maker for mixing genres
+5. **Check:** syllables, clashes between your style and tags, worn-out phrases and a feel check
+6. **Suno:** a copy button for each Suno box, notes on each run, and saved versions
 
 ## Good to know
 
+- There's a light and dark switch next to the title.
 - On install, Claude builds a 50,000-word rhyme dictionary in your copy. The page only loads the small piece each lookup needs. If your session can't run the build, a 5,000-word starter list is used until you ask Claude to "build my rhyme dictionary."
 
-- Your songs save to your Claude account, so they show up on any device.
+- Your songs save to your Claude account by themselves, so they show up on any device.
 - The chat and the Suggestor use your normal Claude usage.
 - Claude may ask permission the first time the page uses chat or saving.
 - To update after installing a newer plugin version, type /sunotoolkit again. Claude offers to update your copy and your songs stay safe.

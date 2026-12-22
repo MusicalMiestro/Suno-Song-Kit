@@ -1,6 +1,6 @@
 # Suno Song Kit (For 6.1): Help
 
-Version 0.5.0
+Version 0.52 (beta)
 Created by Christopher Rowe, zombieradish@gmail.com
 
 This guide covers everything in the kit: how to install it, what every tab does, a full walkthrough from idea to Suno, and what to do when something goes wrong.
@@ -14,16 +14,12 @@ This guide covers everything in the kit: how to install it, what every tab does,
 3. The first time you open it
 4. The top bar
 5. The tabs, one by one
-   - 1 Write
-   - 2 Plan length
-   - 3 Style
-   - 4 Exclude
-   - 5 Tags
-   - 6 Suggestor
-   - 7 Check
-   - 8 Versions and notes
-   - Rhymes
-   - My songs
+   - Songs
+   - Write (with Chat, Build backwards, Suggestor, Ideas and Rhymes)
+   - Structure
+   - Sound
+   - Check
+   - Suno
 6. A full walkthrough: idea to Suno
 7. Suno rules the kit follows
 8. The other commands in the plugin
@@ -36,14 +32,14 @@ This guide covers everything in the kit: how to install it, what every tab does,
 
 ## 1. What the kit is
 
-The Suno Song Kit is a songwriting workbench for Suno v6.1 (models v6.1, v6.1-wild and v6-mini; old v6 and v6-wild are still in the menu for matching older songs). It lives in your own Claude account as a private page, so only you can see it.
+The Suno Song Kit is a songwriting workbench for Suno v6.1 (models v6.1, v6.1-wild and v6-mini; 6 Pro and 6 Wild, the older v6 models, are in the menu too). It lives in your own Claude account as a private page, so only you can see it.
 
 It does three jobs:
 - **Write:** a notepad for lyrics and ideas, with a Claude chat beside it that can see your song.
 - **Build:** the style box, Exclude list, section tags and Suno settings, in the formats Suno v6.1 reads best.
 - **Check:** catches the things that make Suno go weird, plus lines that sound forced, cliched or AI-written.
 
-When everything's ready, one button copies the whole package so you can paste it into Suno.
+When everything's ready, the Suno tab has a copy button for each box on Suno's page.
 
 ---
 
@@ -66,33 +62,43 @@ You can also bookmark the kit's link. It's a normal claude.ai page.
 
 - **Your rhyme dictionary gets built.** Claude builds a 50,000-word rhyme and syllable dictionary in your copy. If your Claude session can't run the build, the kit uses a smaller 5,000-word starter list. You can ask Claude to "build my rhyme dictionary" any time later.
 - **Permission prompts.** The first time you save to your account, use the chat or use the Suggestor, Claude may ask if the page can do that. Say yes, or those parts won't work.
-- **A sample song is loaded,** called "Porch Light (sample)," so you can try every tab before you write your own. Delete it from My songs whenever you like.
+- **A sample song is loaded,** called "Porch Light (sample)," so you can try every tab before you write your own. Delete it from Songs whenever you like.
 
 ---
 
 ## 4. The top bar
 
 - **Song picker:** switch between your songs. They're grouped by artist and album.
-- **New song:** starts a blank song under the same artist and album, then takes you to My songs to name it.
-- **Save:** saves the song to your Claude account. The note under the buttons tells you if anything is unsaved.
-- **Copy all for Suno:** copies the settings, lyrics, style and Exclude list in one go, in the same order as Suno's Create page, labeled and ready to paste.
+- **Light and dark switch:** next to the title. It remembers your pick on that device.
+- **New song:** starts a blank song under the same artist and album, then takes you to Songs to name it.
+- **Save:** saves right now. You don't have to press it, because songs save to your Claude account by themselves a few seconds after you stop typing. The note under the button tells you when it's done.
 
-The tab bar stays at the top while you scroll. The numbered tabs follow the order most songs get made in. Rhymes and My songs are tools you can open any time.
-
-**Tip:** your work is also kept in your browser between saves, so a closed tab doesn't lose much. But only **Save** puts it in your account where every device can see it.
+The six tabs stay at the top while you scroll. They follow the order most songs get made in.
 
 ---
 
 ## 5. The tabs, one by one
 
-### 1 Write
+### Songs
 
-This is home base. The left side is a notepad with three pages. The right side is a chat with Claude.
+**This song**
+- **Artist or band, album or project, song title.** Changing the artist or album moves the song.
+- **Save**, **Make a copy** (copies everything except the chat), and **Delete this song** (click twice to confirm).
+
+**Artist profile**
+One per artist: how they sing and talk, what they write about, images they keep coming back to, what they'd never use, their signature move, and their rhyme habits. The chat and the Suggestor read it on every song by that artist, so a whole album sounds like one person. It saves by itself.
+
+**All songs**
+Everything grouped by artist, then album. Search by title, artist or album. Click a song to open it.
+
+### Write
+
+This is home base. Your notepad is on the left and stays put. The tools are on the right: **Chat, Build backwards, Suggestor, Ideas** and **Rhymes.** On a phone, switch between **My lyrics** and **Tools** at the top.
 
 **Lyric sheet**
 - Write your lyrics here, with section tags in square brackets: `[Verse 1]`, `[Chorus]`, `[Bridge]`.
 - The counter shows characters out of Suno's 5,000 limit.
-- Everything else in the kit (Tags, Suggestor, Check, Plan length) reads this sheet.
+- Everything else in the kit reads this sheet.
 
 **Heart of the song**
 This is the most important page in the kit. Fill it in before you write. Claude reads it every time, and it's what keeps lyrics from sounding generic.
@@ -119,12 +125,90 @@ Loose ideas, titles, lines you might use. Notes never go to Suno.
 - Press Enter to send, Shift+Enter for a new line. **Clear chat** wipes the chat for this song.
 - Each message uses your normal Claude usage, the same as a regular chat.
 
-### 2 Plan length
+#### Build backwards
 
-See how long the song will run before you spend credits.
-- The **tempo bar** (BPM, beats per bar, beat type, feel, target length) shows up on this tab and on Check.
+For writing a section from its last line up. Chorus first, then verses, then the bridge.
+
+1. **Section and line count.** Pick what you're writing. You can add a note on what it has to do.
+2. **The last line.** Type your own or press **Give me 5 last lines.** Go for the truest one, not the one that rhymes.
+3. **Say it plain.** Tell what happens in the section like a voicemail to a friend, with no rhymes. Or press **Draft it for me** and fix what isn't true.
+4. **Turn it into lines.** **Cut it into lines** turns your plain version into lyrics without trying to rhyme. Or press **I'll write them myself.** You can type over any line. **3 options** gives you other choices for a weak one.
+5. **Rhyme, only if it helps.** Click a word, type one, or leave it blank, then press **Try a rhyme.** It offers new versions of one line at most. If the plain line is better, it says so. You can skip this step.
+6. **Add to my lyrics and lock it.** If that section is already on your sheet, the button says Replace and tells you how many places it changes. The kit saves a version first, and **Undo** puts it back.
+
+**Scene bank**
+Small moments you could film, like "her mug still in my sink." Add your own or press **Find 12 scenes.** Tick 2 or 3 for the section you're on. The ones marked *yours* are ones you added or that came from your notes.
+
+**Finished sections**
+Lock a section and the Suggestor can't change it. The chat is told to leave it alone. You can still edit it by hand, and you can unlock it any time.
+
+#### Suggestor
+
+For when you're stuck.
+
+1. **Pick the scope:**
+   - **Whole song**
+   - **One section:** click its name in the list.
+   - **Pick lines:** click a section, then click the lines you want help with. **Pick another section** goes back.
+2. **What kind of help:**
+   - **A fresh idea** (anything goes)
+   - **Story pass:** every section does its job and moves the story forward
+   - **Image pass:** real details and fresh comparisons
+   - **Soul pass:** lines that name a feeling get shown instead, and lines that could be in any song get rewritten
+   - **Word pass:** cliches, AI-sounding words, filler, plain talk
+   - **Sound pass:** stresses, syllables, line lengths
+   - **Rhyme pass:** fresher rhymes without bending the meaning. Do this one last.
+
+   When revising, go in that order: story, images, soul, words, sound, rhyme.
+3. **What you're looking for** (optional): "angrier," "a twist at the end," "more internal rhyme." Leave it blank and Claude makes the call.
+4. Press **Suggest.** The suggestion shows underneath. **Words and tags that changed are in red.** A "why" line explains the change.
+5. **Refresh suggestion** gives a completely different take, not a small edit.
+6. **Use this suggestion** puts it on your lyric sheet. Nothing changes until you click it. **Undo** reverses it, and the kit saves a version first.
+
+If you edit your lyrics after getting a suggestion, the kit asks you to suggest again, so it never pastes over the wrong lines.
+
+#### Ideas
+
+- **Break down a song I like:** its shape and how the feeling builds, never its words
+- **Break down an artist I like:** their habits, plus a style box draft with no names in it
+- **One song's story, another song's sound:** a new song from two you like
+- **Turn a journal, poem or article into lyrics:** paste any text
+- **Fresh metaphors:** five, each with a sample line. Add a job or hobby you know well and it pulls from that
+- **Find the good lines in my rambling:** paste two minutes of unedited talk and get your best phrases back word for word
+- **I'm stuck, give me blanks to fill in:** eight easy sentences to finish
+- **Two verses, two feelings:** same topic, two moods
+
+**Add to notes** sends the result to your notes, where the chat, Suggestor and Build backwards can read it. Song and artist breakdowns come from what Claude already knows. It can't hear the track, so double-check anything you plan to rely on.
+
+#### Rhymes
+
+- Type a word to get:
+  - **Perfect rhymes:** same vowel and ending sound
+  - **Two-syllable rhymes:** the last two vowel sounds match. Great for rap and big hooks.
+  - **Three-syllable rhymes:** the last three vowel sounds match. The hardest-hitting kind. These only show up for longer words that have them.
+  - **Near rhymes:** same vowel, different ending. Fresher and less predictable.
+- Every group is split into **1, 2, 3 and 4+ syllable** piles, with the most common words first.
+- Click any word to look up its rhymes.
+- Names and places are in their own pile at the bottom.
+- A word not in the dictionary gets "same spelling at the end" guesses instead.
+
+**My words**
+Slang, names and made-up words aren't in any dictionary. Add one with a word it sounds like:
+- *rizz* sounds like *his*
+- *lunacrux* sounds like *moon a box* (the sound-alike can be several words)
+
+The rhyme finder and syllable counts then know it. My words save to your account and work on every song. Click a word in the list to remove it.
+
+### Structure
+
+Switch between **Length** and **Energy and tags** at the top.
+
+#### Length
+
+See how long the song will run before you spend credits. The plan follows the sections in your lyrics until you change something, so it matches the length on Check.
+- The **tempo bar** (BPM, beats per bar, beat type, beat feel, target length) shows up on this tab and on Check.
 - **Start from a genre layout:** 58 layouts, from modern pop to bluegrass to deathcore. Tick "Also set the usual BPM, meter and feel" to fill the tempo bar too.
-- **Use the sections in my lyrics:** builds the plan from your lyric sheet. Sections with no words get typical lengths (drops 16 bars, intros and outros 8, breaks 4).
+- **Follow my lyrics again:** shows up once you've made your own plan. It goes back to reading your lyric sheet. Sections with no words get typical lengths (drops 16 bars, intros and outros 8, breaks 4).
 - Change any section's bars, add sections or remove them. The total, the time each section starts and a color strip update as you go.
 - The big number is the estimated length, with how far you are from your target.
 - **Odd meters:** for 7/8, set beats to 7 and the beat to "eighth note."
@@ -132,7 +216,29 @@ See how long the song will run before you spend credits.
 
 BPM is a hint to Suno, so real songs land a little off. Use the plan to decide how many sections fit, then set Suno's Duration to match.
 
-### 3 Style
+#### Energy and tags
+
+**Energy map**
+- One slider per section, from 1 (near silent) to 5 (everything at once). It starts with a guess based on the section names.
+- The bar chart shows the shape of the song.
+- **Warnings:** everything at the same level, a chorus that doesn't lift above its verse, a bridge as big as the chorus, the last chorus not being the peak, or nothing quiet after the first chorus.
+- **Put these energy levels into the tag picks below** fills in each section's Energy pick.
+
+**Section tags**
+- One card per section, showing its first line.
+- Pick a **voice** (belted, whispered, rapped, deadpan...), an **energy** level, **instruments** (type or pick from the list) and **anything else.**
+- The preview shows the finished tag, like `[Verse 1: sung low and close, sparse, acoustic guitar]`. It warns you if a tag asks for an instrument your style box doesn't mention.
+- **Add these tags to my lyrics** rewrites only the `[section]` lines. **Your words never change.** **Undo** puts it back, and the kit saves a version first anyway.
+
+### Sound
+
+**What should it sound like?**
+Fill in any of the three, in any mix:
+- **Genre or mix:** type anything, like "mariachi dubstep fusion" or "80s rock."
+- **Inspiration:** an artist or band. The name never goes in the style box, since Suno may block it. Claude describes the tempo, voice, instruments and mix instead.
+- **Feeling:** pick up to 3 from 58, or choose **Something else** and type your own. Each one shows what it often sounds like.
+
+**Write my style** gives you a style box, an Exclude list and a BPM. Nothing changes until you press **Use this style**, and the kit saves a version first if you already had a style. **Try a different one** gives a new take, and **Undo** puts the old one back. Claude works from what it knows about an artist and can't hear the songs, so trust your ears.
 
 **Style box**
 - Write the style as plain sentences in this order: **genre, voice, beat, players, arc, mix, mood.** No labels.
@@ -155,55 +261,23 @@ The Fusion maker has its own BPM box, so it never changes your song's tempo.
 - **Hints show up when they matter.** For example, if your plan runs over 2 minutes and Max Mode is off, or if Variety is above 0 (which lets Suno rewrite your style).
 - Keep **Variety at 0** to keep your style exactly as written. Max Mode costs more credits.
 
-### 4 Exclude
+**Exclude**
 
-- **Tick boxes** for the 20 most common problems: music box or toy bells, a man's or woman's voice sneaking in, vocals buried in reverb, auto-tune, yodeling, harsh noise, trap hi-hats, and more. Each one adds a set of plain items. Untick to remove them.
+- **Tick boxes** for the 20 most common problems, in four groups: music box or toy bells, a man's or woman's voice sneaking in, vocals buried in reverb, auto-tune, yodeling, harsh noise, trap hi-hats, and more. Each one adds a set of plain items. Untick to remove them.
 - **Add your own** items. Any "no" you type gets dropped, since Exclude only needs the item.
 - The counter shows about 1,000 characters (Suno's form limit, not official).
 - **Warnings** show when you exclude something your style box or tags ask for. Suno gets mixed signals.
 
-### 5 Tags
+### Check
 
-**Energy map**
-- One slider per section, from 1 (near silent) to 5 (everything at once). It starts with a guess based on the section names.
-- The bar chart shows the shape of the song.
-- **Warnings:** everything at the same level, a chorus that doesn't lift above its verse, a bridge as big as the chorus, the last chorus not being the peak, or nothing quiet after the first chorus.
-- **Put these energy levels into the tag picks below** fills in each section's Energy pick.
+The buttons at the top show how many notes each part has. Click one to jump there.
 
-**Section tags**
-- One card per section, showing its first line.
-- Pick a **voice** (belted, whispered, rapped, deadpan...), an **energy** level, **instruments** (type or pick from the list) and **anything else.**
-- The preview shows the finished tag, like `[Verse 1: sung low and close, sparse, acoustic guitar]`. It warns you if a tag asks for an instrument your style box doesn't mention.
-- **Add these tags to my lyrics** rewrites only the `[section]` lines. **Your words never change.** **Undo** puts it back, and the kit saves a version first anyway.
-
-### 6 Suggestor
-
-For when you're stuck.
-
-1. **Pick the scope:**
-   - **Whole song**
-   - **One section:** click a section on the left.
-   - **Pick lines:** click a section to zoom in, then click the lines you want help with. **Back to the whole song** zooms out.
-2. **What kind of help:**
-   - **A fresh idea** (anything goes)
-   - **Story pass:** every section does its job and moves the story forward
-   - **Image pass:** real details and fresh comparisons
-   - **Soul pass:** lines that name a feeling get shown instead, and lines that could be in any song get rewritten
-   - **Word pass:** cliches, AI-sounding words, filler, plain talk
-   - **Sound pass:** stresses, syllables, line lengths
-   - **Rhyme pass:** fresher rhymes without bending the meaning. Do this one last.
-
-   When revising, go in that order: story, images, soul, words, sound, rhyme.
-3. **What you're looking for** (optional): "angrier," "a twist at the end," "more internal rhyme." Leave it blank and Claude makes the call.
-4. Press **Suggest.** The suggestion shows on the right. **Words and tags that changed are in red.** A "why" line explains the change.
-5. **Refresh suggestion** gives a completely different take, not a small edit.
-6. **Use this suggestion** puts it on your lyric sheet. Nothing changes until you click it. **Undo** reverses it, and the kit saves a version first.
-
-If you edit your lyrics after getting a suggestion, the kit asks you to suggest again, so it never pastes over the wrong lines.
-
-### 7 Check
-
-Three checks, top to bottom.
+**Lyric check (the red pen)**
+- Every sung line gets a syllable count. Red means Suno will probably rush it at this tempo.
+- Notes for: too many words, ending on a weak word ("the," "of"), "-er" endings that get swallowed, directions in parentheses (parentheses get sung), count-ins like "1, 2, 3," and spelled-out letters.
+- Rhyme letters (A, B, C...) show each section's rhyme pattern. A letter with * is a near rhyme.
+- Section lengths in bars and time, plus a total.
+- The side panel shows the right syllable range for verse and chorus lines at your tempo.
 
 **Style, tags and Exclude**
 Catches the things that confuse Suno:
@@ -234,14 +308,13 @@ Checks meaning, flow and feeling. Rhyme comes last.
 
 **Things only you can judge:** a tick list for the hum test, a quotable caption line, the clip working alone, making sense to a stranger, reading it out loud, comparisons that earn their place, verses that sound like talking, no key line that could be in a thousand other songs, a real detail in every verse, a feeling that moves, and one thing left unsaid.
 
-**Lyric check (the red pen)**
-- Every sung line gets a syllable count. Red means Suno will probably rush it at this tempo.
-- Notes for: too many words, ending on a weak word ("the," "of"), "-er" endings that get swallowed, directions in parentheses (parentheses get sung), count-ins like "1, 2, 3," and spelled-out letters.
-- Rhyme letters (A, B, C...) show each section's rhyme pattern. A letter with * is a near rhyme.
-- Section lengths in bars and time, plus a total.
-- The side panel shows the right syllable range for verse and chorus lines at your tempo.
+### Suno
 
-### 8 Versions and notes
+**Copy buttons**
+There's one for each box on Suno's Create page: settings, lyrics, style and Exclude. Copy a box, paste it in Suno, then come back for the next one. You set the settings by hand under More Options. The page warns you if your lyrics or style are too long. **Copy everything as one block** is there for pasting into a chat or your own notes.
+
+**Suno run notes**
+After each Suno generation, write what happened and what you'll change, then mark it **It worked**, **Close** or **It missed**. This becomes the song's history, so you can see what fixed what.
 
 **Versions**
 - **Save a version** any time, and give it a name like "before the bridge rewrite."
@@ -250,54 +323,20 @@ Checks meaning, flow and feeling. Rhyme comes last.
 - **Restore** brings it back. Your current version gets saved first, so nothing is lost.
 - The kit keeps the last 20. Automatic ones get dropped first.
 
-**Suno run notes**
-After each Suno generation, write what happened and what you'll change, then mark it **It worked**, **Close** or **It missed**. This becomes the song's history, so you can see what fixed what.
-
-### Rhymes
-
-- Type a word to get:
-  - **Perfect rhymes:** same vowel and ending sound
-  - **Two-syllable rhymes:** the last two vowel sounds match. Great for rap and big hooks.
-  - **Three-syllable rhymes:** the last three vowel sounds match. The hardest-hitting kind. These only show up for longer words that have them.
-  - **Near rhymes:** same vowel, different ending. Fresher and less predictable.
-- Every group is split into **1, 2, 3 and 4+ syllable** piles, with the most common words first.
-- Click any word to look up its rhymes.
-- A word not in the dictionary gets "same spelling at the end" guesses instead.
-
-**My words**
-Slang, names and made-up words aren't in any dictionary. Add one with a word it sounds like:
-- *rizz* sounds like *his*
-- *lunacrux* sounds like *moon a box* (the sound-alike can be several words)
-
-The rhyme finder and syllable counts then know it. My words save to your account and work on every song. Click a word in the list to remove it.
-
-### My songs
-
-**This song**
-- **Artist or band, album or project, song title.** Changing the artist or album moves the song.
-- **Save**, **Make a copy** (copies everything except the chat), and **Delete this song** (click twice to confirm).
-
-**Artist profile**
-One per artist: how they sing and talk, what they write about, images they keep coming back to, what they'd never use, their signature move, and their rhyme habits. The chat and the Suggestor read it on every song by that artist, so a whole album sounds like one person. Press **Save profile** after editing.
-
-**All songs**
-Everything grouped by artist, then album. Search by title, artist or album. Click a song to open it.
-
 ---
 
 ## 6. A full walkthrough: idea to Suno
 
-1. **New song.** Name it, and set the artist and album on My songs. Fill in the artist profile if it's a new artist.
-2. **Heart of the song.** Fill in every box you can. Use the chat's "Run the soul interview with me" if you're stuck.
-3. **Plan length.** Pick a genre layout close to what you want and set your target length.
-4. **Write.** Draft the lyrics on the lyric sheet. Ask the chat for help when you need it. It won't touch your words unless you ask.
-5. **Style.** Write the style box, or build one with the Fusion maker. Pick a settings preset.
-6. **Exclude.** Tick anything you've had trouble with before.
-7. **Tags.** Set the energy map, push it into the tag picks, choose voices and instruments, then add the tags.
-8. **Check.** Fix the style and tag clashes first, then the Feel check, then the red pen. Go through the "only you can judge" list.
-9. **Suggestor** (optional). Run passes on weak spots: story, then images, soul, words, sound, rhyme.
-10. **Save a version,** then **Copy all for Suno** and paste each part into Suno.
-11. **Listen.** Write what happened in **Suno run notes.** Change one or two things at a time (style, Exclude, tags or settings), and use Suno's section and lyric edits instead of regenerating the whole song.
+1. **Songs.** Press New song and name it. Set the artist and album. Fill in the artist profile if it's a new artist.
+2. **Write: Heart of the song.** Fill in every box you can. Use the chat's "Run the soul interview with me" if you're stuck.
+3. **Write: the lyrics.** Use the lyric sheet, or Build backwards one section at a time. Ask the chat for help when you need it. It won't touch your words unless you ask.
+4. **Structure: Length.** Set the BPM and target length and see if the song fits.
+5. **Sound.** Write the style box, or build one with the Fusion maker. Pick a settings preset. Tick anything in Exclude you've had trouble with before.
+6. **Structure: Energy and tags.** Set the energy map, choose voices and instruments, then add the tags.
+7. **Check.** Fix the red-pen notes, then the clashes, then the Feel check. Go through the "only you can judge" list.
+8. **Write: Suggestor** (optional). Run passes on weak spots: story, then images, soul, words, sound, rhyme.
+9. **Suno.** Copy each box into Suno and generate.
+10. **Listen.** Write what happened in **Suno run notes.** Change one or two things at a time, and use Suno's section and lyric edits instead of regenerating the whole song.
 
 ---
 
@@ -327,7 +366,8 @@ Everything grouped by artist, then album. Search by title, artist or album. Clic
 
 ## 9. Saving, devices and privacy
 
-- Songs, artist profiles and My words save to **your** Claude account. They show up on any device where you're signed in.
+- Songs, artist profiles and My words save to **your** Claude account by themselves. They show up on any device where you're signed in.
+- **Two devices at once:** if a song was changed in both places, the one you're on wins and the other copy goes under Versions on the Suno tab. Nothing gets thrown out.
 - Your kit is **private** to you unless you share it from the page's Share menu.
 - Nobody else, including the plugin's creator, can see your songs.
 - The chat and the Suggestor run on your normal Claude usage.
@@ -351,7 +391,7 @@ To start over completely, delete the kit from your artifacts and run /sunotoolki
 Open the kit from claude.ai or the Claude app, not from a downloaded file.
 
 **"Couldn't reach your account. Saved in this browser for now."**
-You're signed out, offline, or you said no to the permission prompt. Your work is safe in this browser. Sign in and press Save again.
+You're signed out, offline, or you said no to the permission prompt. Your work is safe in this browser, and it goes up the next time the kit can reach your account. You can also sign in and press Save.
 
 **Rhymes are thin, or common words are missing.**
 You're probably on the 5,000-word starter list. Ask Claude to "build my rhyme dictionary."
@@ -360,34 +400,36 @@ You're probably on the 5,000-word starter list. Ask Claude to "build my rhyme di
 The dictionary files are missing from your copy. Ask Claude to "build my rhyme dictionary," or run /sunotoolkit and accept the update.
 
 **A man's voice took the chorus (or the wrong voice showed up).**
-On Exclude, tick "A man's voice sneaking in." In Style, set Vocal Gender. Say the voice clearly in the style's voice sentence.
+On Sound, tick "A man's voice sneaking in." Set Vocal Gender in the settings. Say the voice clearly in the style's voice sentence.
 
 **Toy bells or a music box keep showing up.**
-Tick "Music box or toy bells" on Exclude. Words like "doll-like," "twinkling" or "icy arpeggio" in your style can pull bells in. Name the real instrument instead ("dark analog synth arpeggio").
+Tick "Music box or toy bells" on Sound. Words like "doll-like," "twinkling" or "icy arpeggio" in your style can pull bells in. Name the real instrument instead ("dark analog synth arpeggio").
 
 **Suno sang my directions.**
 They're probably in parentheses. Move them into [square brackets]. The red pen flags these.
 
 **The song keeps coming out too long or too short.**
-Check Plan length, then set Duration in Suno to match. Cut verse lines before cutting chorus repeats.
+Check Length on the Structure tab, then set Duration in Suno to match. Cut verse lines before cutting chorus repeats.
 
 **Suno flattened my odd meter into 4/4.**
 Describe the groove in words in the style ("lopsided 7/8 groove counted 2+2+3"), raise Weirdness to about 55-65%, or try v6.1-wild.
 
 **I accepted a suggestion and want my old lyrics back.**
-Press Undo right away, or go to Versions and notes and restore "Before a Suggestor change."
+Press Undo right away, or go to Versions on the Suno tab and restore "Before a Suggestor change."
 
 ---
 
 ## 12. Version history
 
-- **0.5.0:** the Lyric Soul Method (soul interview, show don't name, kill the first draft, genre voice, subtext, soul check), two new Heart of the song boxes, a Soul pass in the Suggestor, no-conflict rules and checks, and a 3:30 length cap in the Feel check.
-- **0.4.0:** updated for Suno v6.1: new model menu (v6.1 first), new Weirdness defaults (30-40% normal, 40-50% fusions), Copy all now follows Suno's page order, and the chat knows the tested pitfalls and the new ending.
-- **0.3.0:** this help guide, version and credit added to the kit, plugin and readme.
-- **0.2.0:** rhyme dictionary built on install and loaded in small pieces, rhymes grouped by syllable count, three-syllable rhymes, My words, the rhyme builder, and the songwriter skill.
-- **0.1.0:** first plugin release of the Suno Song Kit (For 6.0).
+- **0.52:** genre, inspiration and 58 feelings that write your style for you.
+- **0.51:** six tabs instead of 12, lyrics and tools side by side, a copy button for each Suno box, auto-save, light and dark, Build backwards with plain talk before rhyme, Ideas, section locks, and a songwriter skill that works on its own.
+- **0.50:** the Lyric Soul Method (soul interview, show don't name, kill the first draft, genre voice, subtext, soul check), two new Heart of the song boxes, a Soul pass in the Suggestor, no-conflict rules and checks, and a 3:30 length cap in the Feel check.
+- **0.40:** updated for Suno v6.1: new model menu (v6.1 first), new Weirdness defaults (30-40% normal, 40-50% fusions), Copy all now follows Suno's page order, and the chat knows the tested pitfalls and the new ending.
+- **0.30:** this help guide, version and credit added to the kit, plugin and readme.
+- **0.20:** rhyme dictionary built on install and loaded in small pieces, rhymes grouped by syllable count, three-syllable rhymes, My words, the rhyme builder, and the songwriter skill.
+- **0.10:** first plugin release of the Suno Song Kit (For 6.0).
 
 ---
 
-Suno Song Kit (For 6.1), version 0.5.0
+Suno Song Kit (For 6.1), version 0.52 (beta)
 Created by Christopher Rowe, zombieradish@gmail.com

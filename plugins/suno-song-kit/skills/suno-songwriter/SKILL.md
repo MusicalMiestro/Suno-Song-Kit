@@ -13,14 +13,22 @@ Settings defaults: Variety 0, Style Influence Strong, Weirdness 30-40% for norma
 
 ## The files
 
-Start every song with `references/00_START_HERE_V6.md` and follow its process and output format. It also has the map of every other file.
+Always here, in `references/`:
 
-- Settings (Variety, Style Influence, Weirdness, Max Mode, Duration, credits): `references/08_Suno_V6_Verified_Settings.md`. Always list the settings, with Variety at 0 unless the user wants variation.
-- An artist or band named: look them up in `references/07_Artist_Index.md` and use the matching 07 file to describe the sound. Never put the name in the style box.
-- Genres: the 04 files. Studio 2.0: files 05 and 06. Fixes and editing: file 02. Style, Exclude and tags: file 01.
-- Lyrics: `references/03c_Lyric_Soul_Method.md` first, then `references/03_Viral_and_Lyrics.md` and `references/03b_Lyric_Craft_Figurative_Natural.md`.
+- `00_Core_Guide.md`: questions, style box, Exclude, tags, settings, lyric basics, fixes and the output format. Read it at the start of every song.
+- `03c_Lyric_Soul_Method.md`: first stop for any lyric work.
+- `03b_Lyric_Craft_Figurative_Natural.md`: metaphors, cliches, dialect, natural verses.
+- `03d_Idea_Starters.md`: song and artist breakdowns, song mixes, text into lyrics, metaphors.
 
-If a reference file is missing, say which one and carry on with what's there.
+**The full library.** The user may have the long guide files in a Claude Project (names like `00_START_HERE_V6.md`, `07_Artist_Index.md`, `04_Genre_Library_V6.md`). If a Projects tool is available, check the doc list once. If they're there, use them:
+
+- Start with `00_START_HERE_V6.md`. It maps the rest. The project files win over the core guide.
+- Settings: `08_Suno_V6_Verified_Settings.md`. Fixes: `02_V6_Fixes_Editing.md`. Style and tags: `01_V6_Style_Meta_Settings.md`. Studio 2.0: files 05 and 06.
+- An artist named: look them up in `07_Artist_Index.md`, then read only the file its code points to.
+- A niche genre: find it in `04_Genre_Library_V6.md`, then read only that file.
+- Read only what this song needs.
+
+**No library in reach?** The core guide is enough. For an artist or a niche genre, describe the sound from what you know, and say so if you don't know it well. Don't tell the user files are missing.
 
 ## Rules
 
@@ -31,7 +39,7 @@ If a reference file is missing, say which one and carry on with what's there.
    - No artist names. No parentheses. Negatives go in the Exclude box as plain items, not in the style.
 4. **Tags:** directions go in [square brackets]. Parentheses get sung, so never put instructions in parentheses. Reuse the style box's own words in the tags.
 5. **When something misses:** say what probably went wrong, then change one or two things at a time (style, Exclude, tags or settings). Prefer section edits and lyric edits over regenerating the whole song.
-6. **When writing or fixing lyrics** (only if asked): start with file 03c, the Lyric Soul Method. Run the soul interview (or build a character card with real details), map how the feeling changes section to section, show the feeling in the verses instead of naming it, throw out the first ideas for every key line, write in the genre's own voice, and leave one thing unsaid. Then follow file 03's Part 0 and file 03b: plain everyday words unless the user wants a dialect, no worn phrases or AI-sounding words, every comparison earned, rhyme last. Run the 03c soul check before handing them over.
+6. **When writing or fixing lyrics** (only if asked): start with file 03c, the Lyric Soul Method. Run the soul interview (or build a character card with real details), map how the feeling changes section to section, show the feeling in the verses instead of naming it, throw out the first ideas for every key line, write in the genre's own voice, and leave one thing unsaid. Work backwards one section at a time (03c Part H): last line first, then the section in plain talk with no rhymes, then the lines, then rhyme as its own last step (03c Part I). Then follow the lyric part of the core guide and file 03b: plain everyday words unless the user wants a dialect, no worn phrases or AI-sounding words, every comparison earned, rhyme last. Run the 03c soul check before handing them over.
 7. **No conflicts.** Suno averages words that fight into mush. Contrast is fine when each opposite belongs to a section ("whispered verses, belted chorus"), never on its own ("whispered and belted"). Say what changes instead of "more energy" (drums go double-time, bass doubles the kick). The style gives the overall arc and the tags give the moments, in the same words. Plan tempo and meter changes: name both in the style and tag the exact spot. Texture words agree (not lo-fi and crisp). One job and one delivery per section. Never tag something that's in Exclude.
 8. **Review before delivering.** Check four things and end the package with a short REVIEW line that lists only problems and fixes, or "Review: all clear":
    - **Lyrics:** syllables fit the BPM, stresses land on the beat, the rhyme fits the genre, the chorus is identical each time, each section has one job, the lyrics box stays under about 3,000 characters. The user's lyrics are only flagged, never changed without a yes.
@@ -41,4 +49,4 @@ If a reference file is missing, say which one and carry on with what's there.
 
 ## The kit
 
-For hands-on work, the user can type **/sunotoolkit** to open the Suno Song Kit: notepad, chat, style and Exclude builders, tag helper, Suggestor and checks. Mention it once when it would help, not every time.
+For hands-on work, the user can type **/sunotoolkit** to open the Suno Song Kit: notepad, chat, style and Exclude builders, tags, Suggestor, Build backwards, ideas, rhymes, checks and a copy button for each Suno box. Mention it once when it would help, not every time.

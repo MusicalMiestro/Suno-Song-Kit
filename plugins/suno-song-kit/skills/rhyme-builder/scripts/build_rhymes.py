@@ -10,12 +10,15 @@
 # words/<letter>.txt = every word starting with that letter (for syllables and looking a word up)
 # rhymes/<vowel>.txt = every word whose rhyme starts on that stressed vowel (all its rhymes live in one file)
 #
+# names.txt (next to this script) lists names and places. in the rhyme files they go last, after a # mark,
+# so the page can show them in their own pile
+#
 # my_words.txt lines look like:   rizz = fizz      or      skrrt = skirt
 # the new word borrows the sound of the word after the =
 #
 # needs: pip install cmudict wordfreq
 
-import argparse, re, sys
+import argparse, os, re, sys
 
 try:
     import cmudict, wordfreq
@@ -93,7 +96,6 @@ def main():
         add(w)
 
     if a.split:
-        import os
         os.makedirs(os.path.join(a.split, 'words'), exist_ok=True)
         os.makedirs(os.path.join(a.split, 'rhymes'), exist_ok=True)
         by_letter, by_vowel = {}, {}
@@ -106,8 +108,18 @@ def main():
         for k, lst in by_letter.items():
             name = k if k.isalpha() else 'other'
             open(os.path.join(a.split, 'words', name + '.txt'), 'w').write(' '.join(lst))
+        nf = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names.txt')
+        names = set()
+        if os.path.exists(nf):
+            names = {l.strip() for l in open(nf, encoding='utf-8') if l.strip() and l[0] != '#'}
+        names -= set(extra)
+        def is_name(e):
+            w = re.match(r"[a-z']+", e).group(0)
+            return w in names or (w.endswith("'s") and w[:-2] in names)
         for k, lst in by_vowel.items():
-            open(os.path.join(a.split, 'rhymes', k + '.txt'), 'w').write(' '.join(lst))
+            plain = [e for e in lst if not is_name(e)]
+            rest = [e for e in lst if is_name(e)]
+            open(os.path.join(a.split, 'rhymes', k + '.txt'), 'w').write(' '.join(plain + ['#'] + rest))
         print('wrote %d words into %d word files and %d rhyme files in %s' % (len(entries), len(by_letter), len(by_vowel), a.split))
     else:
         open(a.out, 'w').write(' '.join(entries))
