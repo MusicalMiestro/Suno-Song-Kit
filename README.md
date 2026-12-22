@@ -30,11 +30,17 @@ Then type `/sunotoolkit`.
 
 ## Update to a new version
 
+**If you downloaded the file:** download it again with the link at the top, open it in Claude and press **Install**.
+
+**If you installed it in Claude Code:** run this in your terminal:
+
 ```
-/plugin marketplace update suno-song-kit-marketplace
+claude plugin update suno-song-kit@suno-song-kit-marketplace
 ```
 
-Then type `/sunotoolkit` again. Claude offers to update your copy of the kit, and your saved songs stay safe.
+Then start a new chat and type `/sunotoolkit`. Claude offers to update your copy of the kit, and your saved songs stay safe.
+
+Claude won't tell you when there's a new version. To hear about them, press **Watch** at the top of this page, then **Custom**, then **Releases**.
 
 ## What's in this repo
 
