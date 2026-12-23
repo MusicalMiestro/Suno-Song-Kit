@@ -1,6 +1,6 @@
 # Suno Song Kit
 
-Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail.com
+Songwriting tools for Suno v6.1. **(PLUGIN FOR CLAUDE)** Created by Christopher Rowe, zombieradish@gmail.com
 
 Version 0.63 (beta)
 
