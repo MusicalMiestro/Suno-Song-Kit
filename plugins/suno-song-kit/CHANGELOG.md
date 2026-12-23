@@ -6,6 +6,7 @@ Beta. Versions go up by 0.01, and 1.0 will be the official release.
 
 ## 0.63
 - Quick fixes now say who tested each one in words that fit everybody
+- License is now GNU AGPL-3.0, and the plugin file includes a copy
 
 ## 0.62
 - /sunotoolkit opens the site first, every time, and always gives the link

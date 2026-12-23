@@ -32,5 +32,5 @@ The kit's rhyme finder and syllable counter read `rhymes.txt`. The script in `sc
 ## Notes
 
 - Nothing here needs the user's songs or lyrics.
-- If there's no shell or no network in this session, say so plainly and suggest the in-kit option instead: Rhymes tab, **My words**, which adds single words to the user's own copy without a rebuild.
+- If there's no shell or no network in this session, say so plainly and suggest the in-kit option instead: the Rhymes tool on the Write tab, **My words**, which adds single words to the user's own copy without a rebuild.
 - Spot-check a few words after building (for example `heart`, `fire`, `goddess`) by searching the file, and mention the result in one line.

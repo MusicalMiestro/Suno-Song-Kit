@@ -34,6 +34,10 @@ Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Ki
 
 See **HELP.md** for the complete how-to: every tab, a walkthrough from idea to Suno, the Suno rules the kit follows, and troubleshooting.
 
+## License
+
+GNU AGPL-3.0. See LICENSE.
+
 ## Version history
 
 See CHANGELOG.md.

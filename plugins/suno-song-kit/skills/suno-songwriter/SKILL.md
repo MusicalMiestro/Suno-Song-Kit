@@ -49,4 +49,4 @@ Always here, in `references/`:
 
 ## The kit
 
-For hands-on work, the user can type **/sunotoolkit** to open the Suno Song Kit: notepad, chat, style and Exclude builders, tags, Suggestor, Build backwards, ideas, rhymes, checks and a copy button for each Suno box. Mention it once when it would help, not every time.
+For hands-on work, the user can type **/sunotoolkit** to open the Suno Song Kit: notepad, chat, style box, Build a Band, Production and mix, Style tweaker, Exclude box, tags, Suggestor, rhyme plans, Build backwards, ideas, rhymes, checks, Troubleshooting, Help and a copy button for each Suno box. Mention it once when it would help, not every time.

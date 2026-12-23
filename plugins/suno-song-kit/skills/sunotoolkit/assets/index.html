@@ -4485,7 +4485,7 @@ $('bkUse').addEventListener('click', () => {
 });
 $('bkUndo').addEventListener('click', () => {
   if(!bkUndoText) return;
-  if(bkUndoText.now !== cur.lyrics){ $('bkMsg').textContent = 'Your lyrics changed since then, so Undo would wipe those edits. The old version is saved under Versions and notes.'; return; }
+  if(bkUndoText.now !== cur.lyrics){ $('bkMsg').textContent = 'Your lyrics changed since then, so Undo would wipe those edits. The old version is saved under Versions on the Suno tab.'; return; }
   cur.lyrics = bkUndoText.lyrics; $('lyr').value = cur.lyrics;
   setLock(bkUndoText.sec, false); bkUndoText = null; writeCount(); drawBack();
   $('bkUndo').hidden = true; $('bkMsg').textContent = 'Put back the way it was.';

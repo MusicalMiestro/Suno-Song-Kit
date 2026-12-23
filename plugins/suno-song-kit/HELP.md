@@ -744,13 +744,15 @@ The dictionary files are missing from your copy. Ask Claude to "build my rhyme d
 When a new plugin version comes out:
 1. Install the new plugin.
 2. Type **/sunotoolkit.** Claude sees your copy is older and offers to update it.
-3. Say yes. Your songs, profiles and words are safe, because they're stored in your account, not in the page.
+3. Say yes. Your songs, profiles and words are safe, because an update only changes the page, not what you saved.
 
 To start over completely, delete the kit from your artifacts and run /sunotoolkit again. Your songs are stored with that copy, so deleting it can delete them too. Copy anything you want to keep first.
 
 ---
 
 ## 10. Version history
+
+License: GNU AGPL-3.0. See the LICENSE file.
 
 - **0.53 to 0.63:** see CHANGELOG.md.
 - **0.52:** genre, inspiration and 58 feelings that write your style for you.
