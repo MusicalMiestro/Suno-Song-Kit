@@ -1,6 +1,6 @@
 ---
 name: sunotoolkit
-description: Opens the Suno Song Kit (For 6.1), a songwriting page for Suno v6.1 with a notepad, Claude chat, style and Exclude builders, tag helper, Suggestor, lyric checks and saved songs. Use when the user types /sunotoolkit, or asks to open, install, update or reset the Suno song kit or Suno toolkit.
+description: Opens the Suno Song Kit (For 6.1) site right away. It's a songwriting page for Suno v6.1 with a notepad, Claude chat, style and Exclude builders, tag helper, Suggestor, lyric checks, troubleshooting and saved songs. Use when the user types /sunotoolkit, or asks to open, install, update or reset the Suno song kit or Suno toolkit.
 ---
 
 # Open the Suno Song Kit
@@ -14,15 +14,27 @@ The full rhyme dictionary (about 50,000 words) isn't shipped. It's built on the 
 
 Each user gets their own copy, so their songs save to their own account and the chat and Suggestor run on their own Claude usage.
 
+## Open it first
+
+Typing /sunotoolkit means "show me the site." Opening the page comes before anything else.
+
+- As soon as you know which copy is theirs, call the Artifact tool's open action on it (`open_artifact` with the slug, or whatever this session calls it). If that tool is listed but not loaded, load it first. Don't ask "want me to open it?"
+- Do this every time, even if the kit was already opened or changed earlier in the same chat.
+- Work out whether an update is needed **after** it's open. An update question never holds up the opening.
+- On a first install or after an update, open it as soon as the page is published and its capabilities are declared. Build the rhyme dictionary after that, with the page already open.
+- Always put the link in the reply too, as the first line: **[Open the Suno Song Kit](the url)**. Some apps only show a card, and some show nothing, so the link is the backup.
+- If there's no open action in this session, give the link. Don't send screenshots or the HTML file in its place.
+- If they typed something after the command, like "fix my chorus," open the kit first and then help with that.
+
 ## Steps
 
-1. **Look for the user's copy.** Use the Artifact tool to list the user's own artifacts and search for the title "Suno Song Kit". Only count artifacts the user owns.
+1. **Look for the user's copy.** Use the Artifact tool to list the user's own artifacts and search for the title "Suno Song Kit". Only count artifacts the user owns. If there's one, open it now (see "Open it first").
 
 2. **If a copy exists:** read just the first 15 lines of it and find `<meta name="ssk-version" content="...">`.
-   - Versions count up by 0.01 (0.50, 0.51, 0.52), and 1.0 is the official release. Older copies used three-part numbers. Anything from 0.1.0 to 0.8.0 is **older** than 0.51.
-   - Same version as `assets/index.html`: open it for the user (give the link, or open it with the Artifact tool if it can). Done.
-   - Newer version than `assets/index.html`: just open it. Never publish the older page over it.
-   - Older version, or no version tag: tell the user in one line that an update is ready and that their saved songs stay safe (they're stored in their account, not in the page). If they say yes, republish `assets/index.html` and `assets/rhymes.txt` over their copy (same slug, base_version from the listing), keep its title, then make sure its capabilities are declared (step 4), and build the dictionary (step 5) if their copy has no `words/` files or is older than 0.51 (the rhyme files changed then). If they added words with the rhyme builder, ask for that list first so it goes back in. Then open it.
+   - Versions count up by 0.01 (0.61, 0.62, 0.63), and 1.0 is the official release. Older copies used three-part numbers. Anything from 0.1.0 to 0.8.0 is **older** than 0.51.
+   - Same version as `assets/index.html`: done, it's already open.
+   - Newer version than `assets/index.html`: done, it's already open. Never publish the older page over it.
+   - Older version, or no version tag: tell the user in one line that an update is ready and that their saved songs stay safe (they're stored in their account, not in the page). If they say yes, republish `assets/index.html` and `assets/rhymes.txt` over their copy (same slug, base_version from the listing), keep its title, then make sure its capabilities are declared (step 4), and build the dictionary (step 5) if their copy has no `words/` files or is older than 0.51 (the rhyme files changed then). If they added words with the rhyme builder, ask for that list first so it goes back in. Then open it again so they see the new version.
    - If there's more than one copy, use the most recent and mention the others.
 
 3. **If there's no copy:** publish a new artifact from files with:
@@ -51,7 +63,8 @@ Each user gets their own copy, so their songs save to their own account and the 
    - No shell, no network, or the install fails: skip this step and say in one line that rhymes will use the smaller starter list for now, and they can ask for "build my rhyme dictionary" later.
 
 6. **Tell the user** in two or three short lines:
-   - The kit is ready and private to them, with the link (skip the link if the app already shows a card for it).
+   - The link, every time, on the first line. Then that the kit is private to them.
+   - If it was already installed, stop after the link and one line at most.
    - The first time they use the chat, the Suggestor or saving, Claude may ask permission for the page.
    - Start on the Write tab and fill in "Heart of the song" first. Chat and suggestions use their normal Claude usage.
 
@@ -59,7 +72,7 @@ Each user gets their own copy, so their songs save to their own account and the 
 
 - **No Artifact tool in this session:** say the kit needs Claude's artifact feature (claude.ai or the Claude desktop app) and stop. Don't send the HTML file as a substitute. Saving and the AI features won't work outside an artifact.
 - **Publishing is refused:** say what the refusal said, in plain words. Don't try to host the page somewhere else.
-- **Reset:** if the user asks to reset the kit, republish the files over their copy (as in the update path). Their saved songs stay in their account. To start completely fresh, they can delete the artifact and run /sunotoolkit again.
+- **Reset:** if the user asks to reset the kit, republish the files over their copy (as in the update path). Their saved songs stay in their account. To start completely fresh, they can delete the artifact and run /sunotoolkit again. Warn them first that the songs are stored with that copy, so deleting it can delete them too.
 
 ## Notes
 

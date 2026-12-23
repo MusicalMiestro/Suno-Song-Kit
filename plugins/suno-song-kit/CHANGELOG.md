@@ -4,6 +4,37 @@ Suno Song Kit (For 6.1). Created by Christopher Rowe, zombieradish@gmail.com
 
 Beta. Versions go up by 0.01, and 1.0 will be the official release.
 
+## 0.63
+- Quick fixes now say who tested each one in words that fit everybody
+- License is now GNU AGPL-3.0, and the plugin file includes a copy
+
+## 0.62
+- /sunotoolkit opens the site first, every time, and always gives the link
+- Fusion maker, Clear buttons and deleted instruments can all be undone, and chat answers stay with their song
+- Flags section names with no brackets, a BPM that doesn't match your style, instruments that aren't in your band, misspelled instruments and Exclude lists that are too long
+- Sound tab reordered, instruments fold up, and a style counter stays on screen
+- Help topics fold up
+
+## 0.61
+- Troubleshooting tab with a chat, 19 quick fixes and What keeps sneaking in
+- Options to leave out blank lines and trailing dots when you copy
+
+## 0.60
+- Help tab in short, simple steps, and a jump list on every tab
+
+## 0.59
+- Production and mix
+
+## 0.55 to 0.58
+- Build a Band with sections, usages, sounds and typing your own, plus the Style tweaker
+
+## 0.54
+- Suno settings moved to the Suno tab
+
+## 0.53
+- Suggestor has four levels and starts on Keep my words
+- How it's sung, stanzas and rhyme plans, better syllable counts, and songs and artists that update by themselves
+
 ## 0.52
 - Sound: type a genre or mix, an inspiration and up to 3 feelings, then press Write my style
 - 58 feelings in 8 groups, each with notes on how it sounds, plus a box for your own

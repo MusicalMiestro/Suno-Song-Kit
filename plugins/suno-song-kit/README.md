@@ -1,8 +1,8 @@
 # Suno Song Kit (For 6.1)
 
-Version 0.52 (beta). Created by Christopher Rowe, zombieradish@gmail.com
+Version 0.63 (beta). Created by Christopher Rowe, zombieradish@gmail.com
 
-Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Kit. The first time, it makes the copy in your Claude account. After that, it just reopens it.
+Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Kit. The first time, it makes the copy in your Claude account. After that, it opens your copy right away, every time, and gives you the link.
 
 ## What's in the kit
 
@@ -10,13 +10,15 @@ Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Ki
 2. **Write:** your lyrics, Heart of the song and notes on one side, and the tools on the other:
    - **Chat** with Claude, which can see your song
    - **Build backwards:** last line first, say it in plain words, cut it into lines, rhyme last if it helps
-   - **Suggestor:** ideas for the whole song, one section or a few lines, with changes in red
+   - **Suggestor:** ideas for the whole song, one section or a few lines, with changes in red. It keeps your words unless you tell it not to
    - **Ideas:** song and artist breakdowns, metaphors, good lines from your rambling, and more
    - **Rhymes:** perfect, near and multi-syllable, plus your own slang
 3. **Structure:** song length for your BPM, an energy map and section tags
-4. **Sound:** turn a genre, an inspiration and a feeling into a style, plus the style box, Exclude box and Suno settings, with a Fusion maker for mixing genres
-5. **Check:** syllables, clashes between your style and tags, worn-out phrases and a feel check
-6. **Suno:** a copy button for each Suno box, notes on each run, and saved versions
+4. **Sound:** start with a genre and feeling, build a band with only the instruments you want, pick the production and mix, let Claude write the style, then tweak one part at a time. The Exclude box and Fusion maker are here too
+5. **Check:** syllables, clashes between your style and tags, worn-out phrases, stanza rhyme plans and a feel check
+6. **Suno:** settings, a copy button for each Suno box, notes on each run, and saved versions
+7. **Troubleshooting:** tell Claude what went wrong, look up quick fixes, or tick what keeps sneaking in
+8. **Help:** step by step instructions for every part, with a search box
 
 ## Good to know
 
@@ -31,6 +33,10 @@ Type **/sunotoolkit** and Claude opens your own private copy of the Suno Song Ki
 ## Full guide
 
 See **HELP.md** for the complete how-to: every tab, a walkthrough from idea to Suno, the Suno rules the kit follows, and troubleshooting.
+
+## License
+
+GNU AGPL-3.0. See LICENSE.
 
 ## Version history
 

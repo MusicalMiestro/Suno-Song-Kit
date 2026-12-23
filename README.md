@@ -2,7 +2,7 @@
 
 Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail.com
 
-Version 0.52 (beta)
+Version 0.63 (beta)
 
 ## Download
 
@@ -48,3 +48,7 @@ Claude won't tell you when there's a new version. To hear about them, press **Wa
 - `plugins/suno-song-kit/`: the plugin itself (the kit page, the songwriter skill and the rhyme builder)
 
 The plugin's own guide is in [plugins/suno-song-kit/HELP.md](plugins/suno-song-kit/HELP.md).
+
+## License
+
+GNU AGPL-3.0. See [LICENSE](LICENSE). You can use, change and share it, but if you share it or run a changed version for other people, you have to share your code under the same license.
