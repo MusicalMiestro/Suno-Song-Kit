@@ -1,7 +1,7 @@
 {
   "name": "suno-song-kit",
-  "version": "0.52.0",
-  "description": "Opens the Suno Song Kit (For 6.1): a songwriting notepad with a Claude chat, style builder, Exclude builder, tag helper, Suggestor, Build backwards helper, idea starters, lyric and feel checks, rhymes, and saved songs by artist and album.",
+  "version": "0.63.0",
+  "description": "Opens the Suno Song Kit (For 6.1): a songwriting notepad with a Claude chat, style builder, band builder, production and mix picks, Style tweaker, Exclude builder, tag helper, Suggestor, rhyme plans, troubleshooting, lyric checks, and saved songs by artist and album.",
   "author": {
     "name": "Christopher Rowe",
     "email": "zombieradish@gmail.com"
@@ -9,5 +9,10 @@
   "homepage": "https://github.com/MusicalMiestro/Suno-Song-Kit",
   "repository": "https://github.com/MusicalMiestro/Suno-Song-Kit",
   "license": "GPL-3.0",
-  "keywords": ["suno", "songwriting", "lyrics", "music"]
+  "keywords": [
+    "suno",
+    "songwriting",
+    "lyrics",
+    "music"
+  ]
 }

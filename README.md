@@ -2,7 +2,7 @@
 
 Songwriting tools for Suno v6.1. Created by Christopher Rowe, zombieradish@gmail.com
 
-Version 0.52 (beta)
+Version 0.63 (beta)
 
 ## Download
 
