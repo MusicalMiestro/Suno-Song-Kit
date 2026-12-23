@@ -1,4 +1,4 @@
-# Suno Song Kit
+# Suno Song Kit (PLUGIN FOR CLAUDE AI)
 
 Songwriting tools for Suno v6.1. **(PLUGIN FOR CLAUDE)** Created by Christopher Rowe, zombieradish@gmail.com
 
